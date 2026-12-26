@@ -198,7 +198,7 @@
     "anthropic": {
       "availability_change": 0,
       "benchmark_upgrade": 2,
-      "model_release": 18,
+      "model_release": 23,
       "score_revision": 0
     },
     "deepseek": {
@@ -210,13 +210,13 @@
     "google": {
       "availability_change": 0,
       "benchmark_upgrade": 3,
-      "model_release": 5,
+      "model_release": 9,
       "score_revision": 1
     },
     "meta": {
       "availability_change": 0,
       "benchmark_upgrade": 3,
-      "model_release": 6,
+      "model_release": 8,
       "score_revision": 1
     },
     "minimax": {
@@ -1348,10 +1348,120 @@
       "model": "Gemini 4 Carbon",
       "score": 60,
       "type": "score_revision"
+    },
+    {
+      "benchmark": "AAII v4.3.2",
+      "company_id": "anthropic",
+      "date": "2026-11-09",
+      "id": "anthropic:Claude Fable 5.2 (High, Default Fallback):release",
+      "model": "Claude Fable 5.2 (High, Default Fallback)",
+      "score": 62,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v4.3.2",
+      "company_id": "anthropic",
+      "date": "2026-11-09",
+      "id": "anthropic:Claude Fable 5.2 (Low, Default Fallback):release",
+      "model": "Claude Fable 5.2 (Low, Default Fallback)",
+      "score": 54,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v4.3.2",
+      "company_id": "anthropic",
+      "date": "2026-11-09",
+      "id": "anthropic:Claude Fable 5.2 (Max, Default Fallback):release",
+      "model": "Claude Fable 5.2 (Max, Default Fallback)",
+      "score": 65,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v4.3.2",
+      "company_id": "anthropic",
+      "date": "2026-11-09",
+      "id": "anthropic:Claude Fable 5.2 (Medium, Default Fallback):release",
+      "model": "Claude Fable 5.2 (Medium, Default Fallback)",
+      "score": 56,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v4.3.2",
+      "company_id": "anthropic",
+      "date": "2026-11-09",
+      "id": "anthropic:Claude Fable 5.2 (Xhigh, Default Fallback):release",
+      "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+      "score": 62,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v4.3.2",
+      "company_id": "meta",
+      "date": "2026-11-09",
+      "id": "meta:Muse Ember (Max):release",
+      "model": "Muse Ember (Max)",
+      "score": 36,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v4.3.2",
+      "company_id": "meta",
+      "date": "2026-11-09",
+      "id": "meta:Muse Ember (Xhigh):release",
+      "model": "Muse Ember (Xhigh)",
+      "score": 34,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v4.3.2",
+      "company_id": "google",
+      "date": "2026-11-12",
+      "id": "google:Gemini 4 Hydrogen (High):release",
+      "model": "Gemini 4 Hydrogen (High)",
+      "score": 51,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v4.3.2",
+      "company_id": "google",
+      "date": "2026-11-12",
+      "id": "google:Gemini 4 Hydrogen (Low):release",
+      "model": "Gemini 4 Hydrogen (Low)",
+      "score": 27,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v4.3.2",
+      "company_id": "google",
+      "date": "2026-11-12",
+      "id": "google:Gemini 4 Hydrogen (Medium):release",
+      "model": "Gemini 4 Hydrogen (Medium)",
+      "score": 41,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v4.3.2",
+      "company_id": "google",
+      "date": "2026-11-12",
+      "id": "google:Gemini 4 Hydrogen (Xhigh):release",
+      "model": "Gemini 4 Hydrogen (Xhigh)",
+      "score": 54,
+      "stage": "official",
+      "type": "model_release"
     }
   ],
   "meta": {
-    "as_of": "2026-11-06",
+    "as_of": "2026-12-26",
     "benchmark": "AAII v4.3.2",
     "note": "事件流；benchmark_upgrade = 同一模型换了评测版本（口径变更，不是能力变化）"
   }

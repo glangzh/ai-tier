@@ -1,11 +1,200 @@
 {
   "snapshots": [
     {
+      "as_of": "2026-12-26",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-12-26.json",
+      "generated_at": "2026-12-26T20:14:02",
+      "latest": true,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-27",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-27.json",
+      "generated_at": "2026-11-27T08:08:42",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-25",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-25.json",
+      "generated_at": "2026-11-25T08:00:48",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-24",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-24.json",
+      "generated_at": "2026-11-24T20:05:31",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-23",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-23.json",
+      "generated_at": "2026-11-23T08:07:37",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-22",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-22.json",
+      "generated_at": "2026-11-22T10:48:11",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-21",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-21.json",
+      "generated_at": "2026-11-21T11:07:22",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-20",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-20.json",
+      "generated_at": "2026-11-20T08:02:40",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-19",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-19.json",
+      "generated_at": "2026-11-19T08:03:57",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-18",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-18.json",
+      "generated_at": "2026-11-18T08:04:51",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-17",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-17.json",
+      "generated_at": "2026-11-17T08:00:14",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-16",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-16.json",
+      "generated_at": "2026-11-16T08:03:51",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-15",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-15.json",
+      "generated_at": "2026-11-15T08:04:38",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-14",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-14.json",
+      "generated_at": "2026-11-14T07:57:26",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-13",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-13.json",
+      "generated_at": "2026-11-13T08:04:43",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-12",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-12.json",
+      "generated_at": "2026-11-12T08:04:15",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-11",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-11.json",
+      "generated_at": "2026-11-11T07:57:37",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-10",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-10.json",
+      "generated_at": "2026-11-10T08:00:28",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-09",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-09.json",
+      "generated_at": "2026-11-09T08:01:57",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-08",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-08.json",
+      "generated_at": "2026-11-08T08:04:49",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-11-07",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-11-07.json",
+      "generated_at": "2026-11-07T08:01:47",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
       "as_of": "2026-11-06",
       "benchmark": "AAII v4.3.2",
       "file": "history/2026-11-06.json",
       "generated_at": "2026-11-06T08:10:39",
-      "latest": true,
+      "latest": false,
       "rows": 12,
       "verified": true
     },

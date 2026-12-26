@@ -1,25 +1,25 @@
 {
   "dimensions": [
     {
-      "anchor_gens": 5,
-      "anchor_span_days": 117,
+      "anchor_gens": 0,
+      "anchor_span_days": 0,
       "key": "coding",
       "label": "编码",
-      "timeline_ok": true
+      "timeline_ok": false
     },
     {
-      "anchor_gens": 5,
-      "anchor_span_days": 159,
+      "anchor_gens": 0,
+      "anchor_span_days": 0,
       "key": "science",
       "label": "科学推理",
-      "timeline_ok": true
+      "timeline_ok": false
     },
     {
-      "anchor_gens": 3,
-      "anchor_span_days": 60,
+      "anchor_gens": 0,
+      "anchor_span_days": 0,
       "key": "general",
       "label": "通用长文档",
-      "timeline_ok": true
+      "timeline_ok": false
     },
     {
       "anchor_gens": 0,
@@ -43,15 +43,15 @@
       "timeline_ok": false
     },
     {
-      "anchor_gens": 5,
-      "anchor_span_days": 138,
+      "anchor_gens": 0,
+      "anchor_span_days": 0,
       "key": "analysis",
       "label": "数据分析",
       "timeline_ok": false
     }
   ],
   "meta": {
-    "as_of": "2026-11-06",
+    "as_of": "2026-12-26",
     "benchmark": "AAII v4.3.2",
     "frontier": {
       "date": "2026-09-22",
@@ -74,22 +74,22 @@
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": 56.2,
-          "status": "no_timeline"
+          "score": null,
+          "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 0,
-          "score": 63.2,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "general": {
-          "anchor_gens": 3,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 0,
-          "score": 46.9,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": null,
@@ -106,14 +106,14 @@
           "status": "unmeasured"
         },
         "science": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 0,
-          "score": 46.5,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         }
       },
-      "model": "Claude Opus 5.5",
+      "model": "Claude Fable 5.2 (Max, Default Fallback)",
       "name": "Anthropic"
     },
     {
@@ -130,22 +130,22 @@
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": 51.2,
-          "status": "no_timeline"
+          "score": null,
+          "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 21,
-          "score": 57.8,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "general": {
-          "anchor_gens": 3,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 28,
-          "score": 45,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": null,
@@ -162,11 +162,11 @@
           "status": "unmeasured"
         },
         "science": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 64,
-          "score": 43.2,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         }
       },
       "model": "GPT-6 Astra (max)",
@@ -186,22 +186,22 @@
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": 52.5,
-          "status": "no_timeline"
+          "score": null,
+          "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 114,
-          "score": 41.6,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "general": {
-          "anchor_gens": 3,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 83,
-          "score": 35.1,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": null,
@@ -218,11 +218,11 @@
           "status": "unmeasured"
         },
         "science": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 141,
-          "score": 30.4,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         }
       },
       "model": "Grok 4.7 (xhigh)",
@@ -242,22 +242,22 @@
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": 38.8,
-          "status": "no_timeline"
+          "score": null,
+          "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": -2,
-          "score": 64,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "general": {
-          "anchor_gens": 3,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 57,
-          "score": 39.8,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": null,
@@ -274,11 +274,11 @@
           "status": "unmeasured"
         },
         "science": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 111,
-          "score": 38.5,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         }
       },
       "model": "Kimi K3.1 Pro",
@@ -298,22 +298,22 @@
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": 38.8,
-          "status": "no_timeline"
+          "score": null,
+          "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 107,
-          "score": 50.5,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "general": {
-          "anchor_gens": 3,
-          "beyond_pool": true,
-          "gap_days": 169,
-          "score": 20,
-          "status": "measured"
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": null,
@@ -330,11 +330,11 @@
           "status": "unmeasured"
         },
         "science": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 140,
-          "score": 30.7,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         }
       },
       "model": "GLM-5.3 (max)",
@@ -365,11 +365,11 @@
           "status": "unmeasured"
         },
         "general": {
-          "anchor_gens": 3,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": -64,
-          "score": 49.4,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": null,
@@ -414,18 +414,18 @@
           "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 13,
-          "score": 59.8,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "general": {
-          "anchor_gens": 3,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 56,
-          "score": 40.1,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": null,
@@ -442,11 +442,11 @@
           "status": "unmeasured"
         },
         "science": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 63,
-          "score": 43.2,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         }
       },
       "model": "Muse Wonder Full (Max)",
@@ -470,18 +470,18 @@
           "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 112,
-          "score": 44.9,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "general": {
-          "anchor_gens": 3,
-          "beyond_pool": true,
-          "gap_days": 169,
-          "score": 20,
-          "status": "measured"
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": null,
@@ -498,11 +498,11 @@
           "status": "unmeasured"
         },
         "science": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 124,
-          "score": 33.7,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         }
       },
       "model": "DeepSeek V4.1 Flash 1017 (Max)",
@@ -526,18 +526,18 @@
           "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 116,
-          "score": 39.6,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "general": {
-          "anchor_gens": 3,
-          "beyond_pool": true,
-          "gap_days": 186,
-          "score": 17,
-          "status": "measured"
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": null,
@@ -554,11 +554,11 @@
           "status": "unmeasured"
         },
         "science": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 117,
-          "score": 35.1,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         }
       },
       "model": "MiniMax-M3.1-Flash",
@@ -578,22 +578,22 @@
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": 45,
-          "status": "no_timeline"
+          "score": null,
+          "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 111,
-          "score": 45.5,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "general": {
-          "anchor_gens": 3,
-          "beyond_pool": true,
-          "gap_days": 134,
-          "score": 26.2,
-          "status": "measured"
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": null,
@@ -610,11 +610,11 @@
           "status": "unmeasured"
         },
         "science": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 142,
-          "score": 30.4,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         }
       },
       "model": "Qwen3.8 Max (0902)",
@@ -634,22 +634,22 @@
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": 37.5,
-          "status": "no_timeline"
+          "score": null,
+          "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 109,
-          "score": 47.9,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "general": {
-          "anchor_gens": 3,
-          "beyond_pool": true,
-          "gap_days": 177,
-          "score": 18.6,
-          "status": "measured"
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": null,
@@ -666,11 +666,11 @@
           "status": "unmeasured"
         },
         "science": {
-          "anchor_gens": 5,
+          "anchor_gens": null,
           "beyond_pool": false,
-          "gap_days": 112,
-          "score": 38,
-          "status": "measured"
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         }
       },
       "model": "MiMo-V2.6-Pro",
