@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-28",
   "source": {
     "name": "Artificial Analysis",
     "url": "https://artificialanalysis.ai/leaderboards/models",
@@ -136,20 +136,6 @@
       "outputUsdPerMillion": 40
     },
     {
-      "id": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
-      "name": "Gemini 4 Neon (Xhigh)",
-      "developer": "Google",
-      "family": "gemini",
-      "openWeights": false,
-      "intelligence": 59,
-      "costPerTaskUsd": 7.54,
-      "outputTokensPerSecond": null,
-      "timeToFirstTokenSeconds": null,
-      "endToEndSeconds": null,
-      "inputUsdPerMillion": 3,
-      "outputUsdPerMillion": 15
-    },
-    {
       "id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
       "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
       "developer": "Anthropic",
@@ -162,6 +148,20 @@
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
+    },
+    {
+      "id": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
+      "name": "Gemini 4 Neon (Xhigh)",
+      "developer": "Google",
+      "family": "gemini",
+      "openWeights": false,
+      "intelligence": 59,
+      "costPerTaskUsd": 10.81,
+      "outputTokensPerSecond": null,
+      "timeToFirstTokenSeconds": null,
+      "endToEndSeconds": null,
+      "inputUsdPerMillion": 3,
+      "outputUsdPerMillion": 15
     },
     {
       "id": "claude-fable-5-2-xhigh",
@@ -366,7 +366,7 @@
       "family": "gemini",
       "openWeights": false,
       "intelligence": 51,
-      "costPerTaskUsd": 2.18,
+      "costPerTaskUsd": 3.58,
       "outputTokensPerSecond": null,
       "timeToFirstTokenSeconds": null,
       "endToEndSeconds": null,
@@ -632,7 +632,7 @@
       "family": "qwen",
       "openWeights": false,
       "intelligence": 39,
-      "costPerTaskUsd": 3.65,
+      "costPerTaskUsd": 2.38,
       "outputTokensPerSecond": null,
       "timeToFirstTokenSeconds": null,
       "endToEndSeconds": null,
@@ -758,7 +758,7 @@
       "family": "glm",
       "openWeights": true,
       "intelligence": 37,
-      "costPerTaskUsd": 6.57,
+      "costPerTaskUsd": 9.25,
       "outputTokensPerSecond": null,
       "timeToFirstTokenSeconds": null,
       "endToEndSeconds": null,
@@ -926,7 +926,7 @@
       "family": "mistral",
       "openWeights": true,
       "intelligence": 24,
-      "costPerTaskUsd": 2.77,
+      "costPerTaskUsd": 1.79,
       "outputTokensPerSecond": null,
       "timeToFirstTokenSeconds": null,
       "endToEndSeconds": null,
