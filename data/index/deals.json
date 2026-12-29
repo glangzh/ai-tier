@@ -2,126 +2,6 @@
   {
     "schemaVersion": 0,
     "occurredAt": "2026-09-18",
-    "publishedAt": "2026-09-18T17:38:00Z",
-    "verification": "auto_verified",
-    "category": "creditsPromotion",
-    "region": null,
-    "startsAt": null,
-    "startsAtText": null,
-    "expiresAt": "2026-11-30T23:59:59+08:00",
-    "expiresAtText": "即日起至2026年11月30日期间",
-    "validityText": null,
-    "supersedes": null,
-    "offerKey": "64cf70e68f3bd04d",
-    "promotionType": "referral",
-    "appliesTo": [
-      "agent"
-    ],
-    "vendor": "workbuddy",
-    "entity": "workbuddy",
-    "amount": "你得 50 积分",
-    "eligibility": "每邀请一位新注册 好友 完成一次对话/任务",
-    "baseline": null,
-    "howToClaim": "invite",
-    "restrictions": "受邀好友首次注册后须完成一次对话或任务，邀请人得 50 积分；首次注册后 7 天内累计活跃满 3 天另得 100，3 天不要求连续；30 天内首次付费升级，双方各得 500。",
-    "claimUrl": "https://www.workbuddy.cn/events/invite",
-    "sourceId": "workbuddy-invite",
-    "facts": [
-      {
-        "quote": "基础奖：每邀请一位新注册 好友 完成一次对话/任务 ， 你得 50 积分 活跃奖： 好友 首次注册后 7 天内累计活跃满 3 天， 你得 100 积分",
-        "url": "https://www.workbuddy.cn/events/invite",
-        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
-      },
-      {
-        "quote": "注：「活跃」= 当天有任意有效使用行为（发起对话、调用工具、执行任务等）即算 1 天；3 天不要求连续。",
-        "url": "https://www.workbuddy.cn/events/invite",
-        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
-      },
-      {
-        "quote": "受邀新人 30 天内首次 付费升级个人版 ， 你 和 好友 各得 500 积分",
-        "url": "https://www.workbuddy.cn/events/invite",
-        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
-      },
-      {
-        "quote": "即日起至2026年10月31日期间，推荐好友使用，一起拿积分",
-        "url": "https://www.workbuddy.cn/events/invite",
-        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
-      },
-      {
-        "quote": "分享专属链接 将专属邀请链接或海报分享给好友",
-        "url": "https://www.workbuddy.cn/events/invite",
-        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
-      },
-      {
-        "quote": "即日起至2026年11月30日期间",
-        "url": "https://www.workbuddy.cn/events/invite",
-        "snapshot": "snapshots/workbuddy-invite/2026-11-01-0119-ce0d6830.json"
-      }
-    ],
-    "quantity": {
-      "value": 50,
-      "unit": "points",
-      "raw": "你得 50 积分"
-    }
-  },
-  {
-    "schemaVersion": 0,
-    "occurredAt": "2026-09-18",
-    "publishedAt": "2026-09-18T17:38:00Z",
-    "verification": "auto_verified",
-    "category": "creditsPromotion",
-    "region": null,
-    "startsAt": null,
-    "startsAtText": null,
-    "expiresAt": "2026-11-30T23:59:59+08:00",
-    "expiresAtText": "即日起至2026年11月30日期间",
-    "validityText": null,
-    "supersedes": null,
-    "offerKey": "8e0188729b6bfd63",
-    "promotionType": "newcomer",
-    "appliesTo": [
-      "agent"
-    ],
-    "vendor": "workbuddy",
-    "entity": "workbuddy",
-    "amount": "即得 2,000 积分",
-    "eligibility": "好友 首次注册并 完成一次对话/任务",
-    "baseline": null,
-    "howToClaim": "signup",
-    "restrictions": "通过邀请链接首次注册后，还须完成一次对话或任务，方可获得 2,000 积分；截止 2026 年 10 月 31 日。",
-    "claimUrl": "https://www.workbuddy.cn/events/invite",
-    "sourceId": "workbuddy-invite",
-    "facts": [
-      {
-        "quote": "好友 首次注册并 完成一次对话/任务 ，即得 2,000 积分 新用户礼包（截止日期：2026年10月31日）",
-        "url": "https://www.workbuddy.cn/events/invite",
-        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
-      },
-      {
-        "quote": "即日起至2026年10月31日期间，推荐好友使用，一起拿积分",
-        "url": "https://www.workbuddy.cn/events/invite",
-        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
-      },
-      {
-        "quote": "分享专属链接 将专属邀请链接或海报分享给好友",
-        "url": "https://www.workbuddy.cn/events/invite",
-        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
-      },
-      {
-        "quote": "即日起至2026年11月30日期间",
-        "url": "https://www.workbuddy.cn/events/invite",
-        "snapshot": "snapshots/workbuddy-invite/2026-11-01-0119-ce0d6830.json"
-      }
-    ],
-    "quantity": {
-      "value": 2000,
-      "unit": "points",
-      "raw": "即得 2,000 积分"
-    }
-  },
-  {
-    "schemaVersion": 0,
-    "occurredAt": "2026-09-18",
     "publishedAt": "2026-09-18T15:00:00Z",
     "verification": "auto_verified",
     "category": "creditsPromotion",
@@ -730,9 +610,9 @@
         "snapshot": "snapshots/volcengine-free-inference-quota/2026-09-27-1357-c44bd2c5.json"
       },
       {
-        "quote": "在安心体验模式下，您调用推理 API 时仅消耗平台赠送的 50w token 免费额度，接近免费额度后服务将暂停，避免产生额外费用。",
+        "quote": "安心体验模式是火山方舟平台为您提供的体验模式，可以保障您免费体验模型推理服务，又不产生费用。在安心体验模式下，您调用推理 API 时仅消耗平台赠送的 50w token 免费额度，免费额度用尽后服务将暂停，避免产生额外费用。",
         "url": "https://www.volcengine.com/docs/82379/1465347?lang=zh",
-        "snapshot": "snapshots/volcengine-easy-mode-terms/2026-09-27-1356-4596cdd8.json"
+        "snapshot": "snapshots/volcengine-easy-mode-terms/2026-12-29-1212-9e718d1a.json"
       },
       {
         "quote": "免费额度仅适用于抵扣模型推理消耗的 token（50w 免费 token），不能抵扣使用各类插件、知识库等产生的费用。因此，即使您开启安心体验模式，如果使用了联网插件、知识库等内容，这部分费用是无法抵扣的。",

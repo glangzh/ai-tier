@@ -758,6 +758,71 @@
   },
   {
     "schemaVersion": 0,
+    "occurredAt": "2026-09-18",
+    "publishedAt": "2026-09-18T17:38:00Z",
+    "verification": "auto_verified",
+    "category": "creditsPromotion",
+    "region": null,
+    "startsAt": null,
+    "startsAtText": null,
+    "expiresAt": "2026-11-30T23:59:59+08:00",
+    "expiresAtText": "即日起至2026年11月30日期间",
+    "validityText": null,
+    "supersedes": null,
+    "offerKey": "64cf70e68f3bd04d",
+    "promotionType": "referral",
+    "appliesTo": [
+      "agent"
+    ],
+    "vendor": "workbuddy",
+    "entity": "workbuddy",
+    "amount": "你得 50 积分",
+    "eligibility": "每邀请一位新注册 好友 完成一次对话/任务",
+    "baseline": null,
+    "howToClaim": "invite",
+    "restrictions": "受邀好友首次注册后须完成一次对话或任务，邀请人得 50 积分；首次注册后 7 天内累计活跃满 3 天另得 100，3 天不要求连续；30 天内首次付费升级，双方各得 500。",
+    "claimUrl": "https://www.workbuddy.cn/events/invite",
+    "sourceId": "workbuddy-invite",
+    "facts": [
+      {
+        "quote": "基础奖：每邀请一位新注册 好友 完成一次对话/任务 ， 你得 50 积分 活跃奖： 好友 首次注册后 7 天内累计活跃满 3 天， 你得 100 积分",
+        "url": "https://www.workbuddy.cn/events/invite",
+        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
+      },
+      {
+        "quote": "注：「活跃」= 当天有任意有效使用行为（发起对话、调用工具、执行任务等）即算 1 天；3 天不要求连续。",
+        "url": "https://www.workbuddy.cn/events/invite",
+        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
+      },
+      {
+        "quote": "受邀新人 30 天内首次 付费升级个人版 ， 你 和 好友 各得 500 积分",
+        "url": "https://www.workbuddy.cn/events/invite",
+        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
+      },
+      {
+        "quote": "即日起至2026年10月31日期间，推荐好友使用，一起拿积分",
+        "url": "https://www.workbuddy.cn/events/invite",
+        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
+      },
+      {
+        "quote": "分享专属链接 将专属邀请链接或海报分享给好友",
+        "url": "https://www.workbuddy.cn/events/invite",
+        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
+      },
+      {
+        "quote": "即日起至2026年11月30日期间",
+        "url": "https://www.workbuddy.cn/events/invite",
+        "snapshot": "snapshots/workbuddy-invite/2026-11-01-0119-ce0d6830.json"
+      }
+    ],
+    "quantity": {
+      "value": 50,
+      "unit": "points",
+      "raw": "你得 50 积分"
+    }
+  },
+  {
+    "schemaVersion": 0,
     "offerKey": "86005e88dff38638",
     "occurredAt": "2026-10-16",
     "publishedAt": "2026-10-16T00:13:48.247750+00:00",
@@ -844,6 +909,61 @@
       "at": "2026-09-18"
     },
     "quantity": null
+  },
+  {
+    "schemaVersion": 0,
+    "occurredAt": "2026-09-18",
+    "publishedAt": "2026-09-18T17:38:00Z",
+    "verification": "auto_verified",
+    "category": "creditsPromotion",
+    "region": null,
+    "startsAt": null,
+    "startsAtText": null,
+    "expiresAt": "2026-11-30T23:59:59+08:00",
+    "expiresAtText": "即日起至2026年11月30日期间",
+    "validityText": null,
+    "supersedes": null,
+    "offerKey": "8e0188729b6bfd63",
+    "promotionType": "newcomer",
+    "appliesTo": [
+      "agent"
+    ],
+    "vendor": "workbuddy",
+    "entity": "workbuddy",
+    "amount": "即得 2,000 积分",
+    "eligibility": "好友 首次注册并 完成一次对话/任务",
+    "baseline": null,
+    "howToClaim": "signup",
+    "restrictions": "通过邀请链接首次注册后，还须完成一次对话或任务，方可获得 2,000 积分；截止 2026 年 10 月 31 日。",
+    "claimUrl": "https://www.workbuddy.cn/events/invite",
+    "sourceId": "workbuddy-invite",
+    "facts": [
+      {
+        "quote": "好友 首次注册并 完成一次对话/任务 ，即得 2,000 积分 新用户礼包（截止日期：2026年10月31日）",
+        "url": "https://www.workbuddy.cn/events/invite",
+        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
+      },
+      {
+        "quote": "即日起至2026年10月31日期间，推荐好友使用，一起拿积分",
+        "url": "https://www.workbuddy.cn/events/invite",
+        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
+      },
+      {
+        "quote": "分享专属链接 将专属邀请链接或海报分享给好友",
+        "url": "https://www.workbuddy.cn/events/invite",
+        "snapshot": "snapshots/workbuddy-invite/2026-10-12-1209-6c801133.json"
+      },
+      {
+        "quote": "即日起至2026年11月30日期间",
+        "url": "https://www.workbuddy.cn/events/invite",
+        "snapshot": "snapshots/workbuddy-invite/2026-11-01-0119-ce0d6830.json"
+      }
+    ],
+    "quantity": {
+      "value": 2000,
+      "unit": "points",
+      "raw": "即得 2,000 积分"
+    }
   },
   {
     "schemaVersion": 0,

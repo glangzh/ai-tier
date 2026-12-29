@@ -312,13 +312,13 @@
             "company": "智谱",
             "company_id": "zhipu",
             "date": "2026-12-02",
-            "direction": null,
-            "equivalent_date": null,
+            "direction": "behind",
+            "equivalent_date": "2026-10-11",
             "estimated": false,
-            "gap_days": null,
+            "gap_days": 52,
             "model": "GLM-5.4 (Max)",
             "score": 37,
-            "status": "out_of_range",
+            "status": "ok",
             "tier": "T4"
           },
           {
@@ -750,13 +750,13 @@
             "company": "OpenAI",
             "company_id": "openai",
             "date": "2026-12-11",
-            "direction": null,
-            "equivalent_date": null,
+            "direction": "ahead",
+            "equivalent_date": "2026-12-02",
             "estimated": false,
-            "gap_days": null,
+            "gap_days": -52,
             "model": "GPT-6.3 Astra (Max)",
             "score": 61,
-            "status": "out_of_range",
+            "status": "ok",
             "tier": "T1"
           },
           {
@@ -776,13 +776,13 @@
             "company": "Meta",
             "company_id": "meta",
             "date": "2026-10-12",
-            "direction": null,
-            "equivalent_date": null,
+            "direction": "ahead",
+            "equivalent_date": "2026-12-02",
             "estimated": false,
-            "gap_days": null,
+            "gap_days": -66,
             "model": "Muse Wonder Full (Max)",
             "score": 46,
-            "status": "out_of_range",
+            "status": "ok",
             "tier": "T3"
           },
           {
@@ -841,13 +841,13 @@
             "company": "DeepSeek",
             "company_id": "deepseek",
             "date": "2026-12-14",
-            "direction": null,
-            "equivalent_date": null,
+            "direction": "ahead",
+            "equivalent_date": "2026-12-02",
             "estimated": false,
-            "gap_days": null,
+            "gap_days": -8,
             "model": "DeepSeek V4.1 Flash 1214 (Max)",
             "score": 40,
-            "status": "out_of_range",
+            "status": "ok",
             "tier": "T4"
           },
           {
@@ -891,18 +891,23 @@
           }
         ],
         "date_end": "2026-12-02",
-        "date_start": "2026-12-02",
+        "date_start": "2026-08-26",
         "id": "zhipu",
         "line_key": "line.zhipu",
         "name": "智谱",
         "points": [
+          {
+            "date": "2026-08-26",
+            "model": "GLM-5.3-Flash (Max)",
+            "score": 26
+          },
           {
             "date": "2026-12-02",
             "model": "GLM-5.4 (Max)",
             "score": 37
           }
         ],
-        "status": "insufficient"
+        "status": "ok"
       },
       {
         "benchmark": "AAII v5.1.1",
@@ -1207,13 +1212,13 @@
             "company": "智谱",
             "company_id": "zhipu",
             "date": "2026-12-02",
-            "direction": null,
-            "equivalent_date": null,
+            "direction": "behind",
+            "equivalent_date": "2026-09-27",
             "estimated": false,
-            "gap_days": null,
+            "gap_days": 66,
             "model": "GLM-5.4 (Max)",
             "score": 37,
-            "status": "out_of_range",
+            "status": "ok",
             "tier": "T4"
           },
           {
@@ -1734,13 +1739,13 @@
             "company": "智谱",
             "company_id": "zhipu",
             "date": "2026-12-02",
-            "direction": null,
-            "equivalent_date": null,
+            "direction": "behind",
+            "equivalent_date": "2026-11-24",
             "estimated": false,
-            "gap_days": null,
+            "gap_days": 8,
             "model": "GLM-5.4 (Max)",
             "score": 37,
-            "status": "out_of_range",
+            "status": "ok",
             "tier": "T4"
           },
           {
@@ -2873,6 +2878,15 @@
         "tier": "T3"
       },
       {
+        "company": "智谱",
+        "company_id": "zhipu",
+        "date": "2026-08-26",
+        "kind": "company",
+        "model": "GLM-5.3-Flash (Max)",
+        "score": 26,
+        "tier": "T3"
+      },
+      {
         "company": "OpenAI",
         "company_id": "openai",
         "date": "2026-10-26",
@@ -2932,6 +2946,15 @@
         "date": "2026-11-12",
         "kind": "company",
         "model": "Gemini 4 Hydrogen (Low)",
+        "score": 22,
+        "tier": "T4"
+      },
+      {
+        "company": "腾讯",
+        "company_id": "tencent",
+        "date": "2026-11-16",
+        "kind": "company",
+        "model": "Tencent Hy4 Flash",
         "score": 22,
         "tier": "T4"
       },
@@ -3225,12 +3248,12 @@
       "ok": true
     },
     {
-      "detail": "12 家可选，6 家可计算，6 家待补曲线",
+      "detail": "12 家可选，7 家可计算，5 家待补曲线",
       "item": "公司对标曲线",
       "ok": true
     },
     {
-      "detail": "66 对，可算 8，换参照一致，前沿池 2 段逐段扰动（每段拉长一半）分档成员全部不变；最陡段 Claude Opus 5.5→Claude Fable 5.2（0.15 分/天）",
+      "detail": "66 对，可算 11，换参照一致，前沿池 2 段逐段扰动（每段拉长一半）分档成员全部不变；最陡段 Claude Opus 5.5→Claude Fable 5.2（0.15 分/天）",
       "item": "两两验证（ALG-08）",
       "ok": true
     },

@@ -246,7 +246,7 @@
     "tencent": {
       "availability_change": 1,
       "benchmark_upgrade": 3,
-      "model_release": 1,
+      "model_release": 2,
       "score_revision": 0
     },
     "xiaomi": {
@@ -258,7 +258,7 @@
     "zhipu": {
       "availability_change": 0,
       "benchmark_upgrade": 3,
-      "model_release": 2,
+      "model_release": 3,
       "score_revision": 1
     }
   },
@@ -330,6 +330,16 @@
       "id": "meta:Muse Glimmer (High):release",
       "model": "Muse Glimmer (High)",
       "score": 6,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "zhipu",
+      "date": "2026-08-26",
+      "id": "zhipu:GLM-5.3-Flash (Max):release",
+      "model": "GLM-5.3-Flash (Max)",
+      "score": 26,
       "stage": "official",
       "type": "model_release"
     },
@@ -1197,6 +1207,16 @@
       "id": "alibaba:Qwen4 Max:release",
       "model": "Qwen4 Max",
       "score": 39,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "tencent",
+      "date": "2026-11-16",
+      "id": "tencent:Tencent Hy4 Flash:release",
+      "model": "Tencent Hy4 Flash",
+      "score": 22,
       "stage": "official",
       "type": "model_release"
     },
