@@ -1,49 +1,49 @@
 {
   "dimensions": [
     {
-      "anchor_gens": 0,
-      "anchor_span_days": 0,
+      "anchor_gens": 2,
+      "anchor_span_days": 48,
       "key": "coding",
       "label": "编码",
-      "timeline_ok": false
+      "timeline_ok": true
     },
     {
-      "anchor_gens": 0,
-      "anchor_span_days": 0,
+      "anchor_gens": 2,
+      "anchor_span_days": 48,
       "key": "science",
       "label": "科学推理",
-      "timeline_ok": false
+      "timeline_ok": true
     },
     {
-      "anchor_gens": 0,
+      "anchor_gens": 1,
       "anchor_span_days": 0,
       "key": "general",
       "label": "通用长文档",
       "timeline_ok": false
     },
     {
-      "anchor_gens": 0,
+      "anchor_gens": 1,
       "anchor_span_days": 0,
       "key": "knowledge",
       "label": "知识准确率",
       "timeline_ok": false
     },
     {
-      "anchor_gens": 0,
-      "anchor_span_days": 0,
+      "anchor_gens": 2,
+      "anchor_span_days": 42,
       "key": "hallucination",
       "label": "抗幻觉",
-      "timeline_ok": false
+      "timeline_ok": true
     },
     {
-      "anchor_gens": 0,
-      "anchor_span_days": 0,
+      "anchor_gens": 2,
+      "anchor_span_days": 42,
       "key": "agent",
       "label": "Agent",
-      "timeline_ok": false
+      "timeline_ok": true
     },
     {
-      "anchor_gens": 0,
+      "anchor_gens": 1,
       "anchor_span_days": 0,
       "key": "analysis",
       "label": "数据分析",
@@ -51,11 +51,11 @@
     }
   ],
   "meta": {
-    "as_of": "2026-12-26",
-    "benchmark": "AAII v4.3.2",
+    "as_of": "2026-12-29",
+    "benchmark": "AAII v5.1.1",
     "frontier": {
-      "date": "2026-09-22",
-      "name": "Claude Opus 5.5"
+      "date": "2026-12-21",
+      "name": "Claude Opus 5.6"
     },
     "note": "维度口径与主表 D 不同源，不可互相加减"
   },
@@ -64,11 +64,11 @@
       "company_id": "anthropic",
       "dims": {
         "agent": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": 0,
+          "score": 67.8,
+          "status": "estimated"
         },
         "analysis": {
           "anchor_gens": null,
@@ -92,18 +92,18 @@
           "status": "unmeasured"
         },
         "hallucination": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": 0,
+          "score": 69,
+          "status": "measured"
         },
         "knowledge": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 76.2,
+          "status": "no_timeline"
         },
         "science": {
           "anchor_gens": null,
@@ -113,7 +113,7 @@
           "status": "unmeasured"
         }
       },
-      "model": "Claude Fable 5.2 (Max, Default Fallback)",
+      "model": "Claude Opus 5.6 (Max, Default Fallback)",
       "name": "Anthropic"
     },
     {
@@ -148,18 +148,18 @@
           "status": "unmeasured"
         },
         "hallucination": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": 32,
+          "score": 50,
+          "status": "measured"
         },
         "knowledge": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 66.2,
+          "status": "no_timeline"
         },
         "science": {
           "anchor_gens": null,
@@ -169,63 +169,63 @@
           "status": "unmeasured"
         }
       },
-      "model": "GPT-6 Astra (max)",
+      "model": "GPT-6.3 Astra (Max)",
       "name": "OpenAI"
     },
     {
       "company_id": "spacexai",
       "dims": {
         "agent": {
-          "anchor_gens": null,
-          "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "anchor_gens": 2,
+          "beyond_pool": true,
+          "gap_days": 2646,
+          "score": 60.1,
+          "status": "estimated"
         },
         "analysis": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 52.5,
+          "status": "no_timeline"
         },
         "coding": {
-          "anchor_gens": null,
-          "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "anchor_gens": 2,
+          "beyond_pool": true,
+          "gap_days": 2657,
+          "score": 41.6,
+          "status": "measured"
         },
         "general": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 43.5,
+          "status": "no_timeline"
         },
         "hallucination": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": -18,
+          "score": 80,
+          "status": "measured"
         },
         "knowledge": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 45.7,
+          "status": "no_timeline"
         },
         "science": {
-          "anchor_gens": null,
-          "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "anchor_gens": 2,
+          "beyond_pool": true,
+          "gap_days": 182,
+          "score": 30.4,
+          "status": "measured"
         }
       },
-      "model": "Grok 4.7 (xhigh)",
+      "model": "Grok 4.7 (Xhigh)",
       "name": "SpaceXAI"
     },
     {
@@ -260,18 +260,18 @@
           "status": "unmeasured"
         },
         "hallucination": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": 0,
+          "score": 69.2,
+          "status": "measured"
         },
         "knowledge": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 35.9,
+          "status": "no_timeline"
         },
         "science": {
           "anchor_gens": null,
@@ -281,7 +281,7 @@
           "status": "unmeasured"
         }
       },
-      "model": "Kimi K3.1 Pro",
+      "model": "Kimi K3.2 Flash (Max)",
       "name": "月之暗面"
     },
     {
@@ -316,18 +316,18 @@
           "status": "unmeasured"
         },
         "hallucination": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": -31,
+          "score": 88.1,
+          "status": "measured"
         },
         "knowledge": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 35.1,
+          "status": "no_timeline"
         },
         "science": {
           "anchor_gens": null,
@@ -337,7 +337,7 @@
           "status": "unmeasured"
         }
       },
-      "model": "GLM-5.3 (max)",
+      "model": "GLM-5.4 (Max)",
       "name": "智谱"
     },
     {
@@ -372,18 +372,18 @@
           "status": "unmeasured"
         },
         "hallucination": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": -28,
+          "score": 86.1,
+          "status": "measured"
         },
         "knowledge": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 60.5,
+          "status": "no_timeline"
         },
         "science": {
           "anchor_gens": null,
@@ -393,18 +393,18 @@
           "status": "unmeasured"
         }
       },
-      "model": "Gemini 4 Carbon (High)",
+      "model": "Gemini 4 Neon (Xhigh)",
       "name": "Google"
     },
     {
       "company_id": "meta",
       "dims": {
         "agent": {
-          "anchor_gens": null,
-          "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "anchor_gens": 2,
+          "beyond_pool": true,
+          "gap_days": 1136,
+          "score": 64.5,
+          "status": "estimated"
         },
         "analysis": {
           "anchor_gens": null,
@@ -414,39 +414,39 @@
           "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": null,
-          "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "anchor_gens": 2,
+          "beyond_pool": true,
+          "gap_days": 493,
+          "score": 59.8,
+          "status": "measured"
         },
         "general": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 45.9,
+          "status": "no_timeline"
         },
         "hallucination": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": -22,
+          "score": 82.4,
+          "status": "measured"
         },
         "knowledge": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 41,
+          "status": "no_timeline"
         },
         "science": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": 109,
+          "score": 43.2,
+          "status": "measured"
         }
       },
       "model": "Muse Wonder Full (Max)",
@@ -484,18 +484,18 @@
           "status": "unmeasured"
         },
         "hallucination": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": 19,
+          "score": 58.1,
+          "status": "measured"
         },
         "knowledge": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 38.8,
+          "status": "no_timeline"
         },
         "science": {
           "anchor_gens": null,
@@ -505,7 +505,7 @@
           "status": "unmeasured"
         }
       },
-      "model": "DeepSeek V4.1 Flash 1017 (Max)",
+      "model": "DeepSeek V4.1 Flash 1214 (Max)",
       "name": "DeepSeek"
     },
     {
@@ -540,18 +540,18 @@
           "status": "unmeasured"
         },
         "hallucination": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": 18,
+          "score": 58.4,
+          "status": "measured"
         },
         "knowledge": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 41,
+          "status": "no_timeline"
         },
         "science": {
           "anchor_gens": null,
@@ -561,25 +561,25 @@
           "status": "unmeasured"
         }
       },
-      "model": "MiniMax-M3.1-Flash",
+      "model": "MiniMax-M4 (Max)",
       "name": "MiniMax"
     },
     {
       "company_id": "alibaba",
       "dims": {
         "agent": {
-          "anchor_gens": null,
-          "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "anchor_gens": 2,
+          "beyond_pool": true,
+          "gap_days": 1440,
+          "score": 63.6,
+          "status": "estimated"
         },
         "analysis": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 46.2,
+          "status": "no_timeline"
         },
         "coding": {
           "anchor_gens": null,
@@ -596,18 +596,18 @@
           "status": "unmeasured"
         },
         "hallucination": {
-          "anchor_gens": null,
+          "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "gap_days": -4,
+          "score": 71.6,
+          "status": "measured"
         },
         "knowledge": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": null,
-          "status": "unmeasured"
+          "score": 43.7,
+          "status": "no_timeline"
         },
         "science": {
           "anchor_gens": null,
@@ -617,7 +617,7 @@
           "status": "unmeasured"
         }
       },
-      "model": "Qwen3.8 Max (0902)",
+      "model": "Qwen4 Max",
       "name": "阿里巴巴"
     },
     {
@@ -652,18 +652,74 @@
           "status": "unmeasured"
         },
         "hallucination": {
+          "anchor_gens": 2,
+          "beyond_pool": false,
+          "gap_days": 48,
+          "score": 39.8,
+          "status": "measured"
+        },
+        "knowledge": {
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": 34.8,
+          "status": "no_timeline"
+        },
+        "science": {
+          "anchor_gens": 2,
+          "beyond_pool": true,
+          "gap_days": 139,
+          "score": 38,
+          "status": "measured"
+        }
+      },
+      "model": "MiMo-V2.6-Pro",
+      "name": "小米"
+    },
+    {
+      "company_id": "tencent",
+      "dims": {
+        "agent": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
           "score": null,
           "status": "unmeasured"
         },
-        "knowledge": {
+        "analysis": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
           "score": null,
           "status": "unmeasured"
+        },
+        "coding": {
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
+        },
+        "general": {
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
+        },
+        "hallucination": {
+          "anchor_gens": 2,
+          "beyond_pool": true,
+          "gap_days": 95,
+          "score": 10.9,
+          "status": "measured"
+        },
+        "knowledge": {
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": 50,
+          "status": "no_timeline"
         },
         "science": {
           "anchor_gens": null,
@@ -673,8 +729,8 @@
           "status": "unmeasured"
         }
       },
-      "model": "MiMo-V2.6-Pro",
-      "name": "小米"
+      "model": "Tencent Hy4",
+      "name": "腾讯"
     }
   ]
 }

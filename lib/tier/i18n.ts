@@ -347,8 +347,8 @@ export const messages: Record<string, Message> = {
   'cap.legendFrontier': { zh: '前沿（{name}）', en: 'Frontier ({name})' },
   'cap.legendThis': { zh: '{name}', en: '{name}' },
   'cap.axisHint': {
-    zh: '七轴 = 七个能力维度，刻度 0~100 分，取自 AA 分项（AAII v4.3）。',
-    en: 'Seven axes, one per capability dimension, 0–100 from AA sub-scores (AAII v4.3).',
+    zh: '七轴 = 七个能力维度，刻度 0~100 分，取自 AA 分项，缺测项留空。',
+    en: 'Seven axes, one per capability dimension, 0–100 from AA sub-scores. Missing measurements are left blank.',
   },
   'cap.thDim': { zh: '维度', en: 'Dimension' },
   'cap.thScore': { zh: '本家', en: 'Model' },

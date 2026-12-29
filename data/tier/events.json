@@ -40,7 +40,7 @@
       "delta": -6.1,
       "from_benchmark": "AAII v4.2",
       "from_score": 42.1,
-      "model": "DeepSeek V4 Pro 0813",
+      "model": "V4 Pro 0813",
       "to_benchmark": "AAII v4.3",
       "to_score": 36
     },
@@ -198,61 +198,61 @@
     "anthropic": {
       "availability_change": 0,
       "benchmark_upgrade": 2,
-      "model_release": 23,
+      "model_release": 32,
       "score_revision": 0
     },
     "deepseek": {
       "availability_change": 0,
-      "benchmark_upgrade": 3,
+      "benchmark_upgrade": 2,
       "model_release": 5,
       "score_revision": 2
     },
     "google": {
       "availability_change": 0,
       "benchmark_upgrade": 3,
-      "model_release": 9,
+      "model_release": 16,
       "score_revision": 1
     },
     "meta": {
       "availability_change": 0,
-      "benchmark_upgrade": 3,
+      "benchmark_upgrade": 4,
       "model_release": 8,
       "score_revision": 1
     },
     "minimax": {
       "availability_change": 0,
       "benchmark_upgrade": 3,
-      "model_release": 3,
+      "model_release": 2,
       "score_revision": 2
     },
     "moonshot": {
       "availability_change": 0,
       "benchmark_upgrade": 3,
-      "model_release": 3,
+      "model_release": 6,
       "score_revision": 1
     },
     "openai": {
       "availability_change": 1,
       "benchmark_upgrade": 2,
-      "model_release": 16,
+      "model_release": 26,
       "score_revision": 1
     },
     "spacexai": {
       "availability_change": 0,
-      "benchmark_upgrade": 2,
+      "benchmark_upgrade": 3,
       "model_release": 3,
       "score_revision": 1
     },
     "tencent": {
       "availability_change": 1,
       "benchmark_upgrade": 3,
-      "model_release": 2,
+      "model_release": 1,
       "score_revision": 0
     },
     "xiaomi": {
       "availability_change": 0,
-      "benchmark_upgrade": 2,
-      "model_release": 3,
+      "benchmark_upgrade": 3,
+      "model_release": 1,
       "score_revision": 1
     },
     "zhipu": {
@@ -264,17 +264,7 @@
   },
   "events": [
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "minimax",
-      "date": "2025-10-26",
-      "id": "minimax:MiniMax-M2:release",
-      "model": "MiniMax-M2",
-      "score": 19,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2025-11-24",
       "id": "anthropic:Claude Opus 4.5:release",
@@ -284,262 +274,62 @@
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "xiaomi",
-      "date": "2025-12-16",
-      "id": "xiaomi:MiMo-V2-Flash (Feb 2026):release",
-      "model": "MiMo-V2-Flash (Feb 2026)",
-      "score": 22,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "moonshot",
-      "date": "2026-01-27",
-      "id": "moonshot:Kimi K2.5 (Reasoning):release",
-      "model": "Kimi K2.5 (Reasoning)",
-      "score": 23,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-02-05",
       "id": "anthropic:Claude Opus 4.6:release",
       "model": "Claude Opus 4.6",
-      "score": 32,
+      "score": 43.7,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "zhipu",
-      "date": "2026-04-07",
-      "id": "zhipu:GLM-5.1 (Reasoning):release",
-      "model": "GLM-5.1 (Reasoning)",
-      "score": 26,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-04-16",
       "id": "anthropic:Claude Opus 4.7:release",
       "model": "Claude Opus 4.7",
-      "score": 41,
+      "score": 53.5,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "xiaomi",
-      "date": "2026-04-22",
-      "id": "xiaomi:MiMo-V2.5-Pro:release",
-      "model": "MiMo-V2.5-Pro",
-      "score": 26,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "openai",
-      "date": "2026-04-23",
-      "id": "openai:GPT-5.5 (xhigh):release",
-      "model": "GPT-5.5 (xhigh)",
-      "score": 39,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "deepseek",
-      "date": "2026-04-24",
-      "id": "deepseek:DeepSeek V4 Pro (max):release",
-      "model": "DeepSeek V4 Pro (max)",
-      "score": 31,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "alibaba",
-      "date": "2026-05-19",
-      "id": "alibaba:Qwen3.7 Max:release",
-      "model": "Qwen3.7 Max",
-      "score": 30,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "google",
-      "date": "2026-05-19",
-      "id": "google:Gemini 3.5 Flash (medium):release",
-      "model": "Gemini 3.5 Flash (medium)",
-      "score": 34,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-05-28",
       "id": "anthropic:Claude Opus 4.8:release",
       "model": "Claude Opus 4.8",
-      "score": 42,
+      "score": 55.7,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "minimax",
-      "date": "2026-06-01",
-      "id": "minimax:MiniMax M3:release",
-      "model": "MiniMax M3",
-      "score": 29,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-06-09",
       "id": "anthropic:Claude Fable 5:release",
       "model": "Claude Fable 5",
-      "score": 50,
+      "score": 59.9,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "tencent",
-      "date": "2026-07-06",
-      "id": "tencent:Hy3:release",
-      "model": "Hy3",
-      "score": 26,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "spacexai",
-      "date": "2026-07-08",
-      "id": "spacexai:Grok 4.5 (high):release",
-      "model": "Grok 4.5 (high)",
-      "score": 39,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "meta",
-      "date": "2026-07-09",
-      "id": "meta:Muse Spark 1.1 (xhigh):release",
-      "model": "Muse Spark 1.1 (xhigh)",
-      "score": 34,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "openai",
-      "date": "2026-07-09",
-      "id": "openai:GPT-5.6 Sol (max):release",
-      "model": "GPT-5.6 Sol (max)",
-      "score": 47,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "moonshot",
-      "date": "2026-07-16",
-      "id": "moonshot:Kimi K3 (max):release",
-      "model": "Kimi K3 (max)",
-      "score": 44,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-07-24",
       "id": "anthropic:Claude Opus 5:release",
       "model": "Claude Opus 5",
-      "score": 51,
+      "score": 60.7,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "deepseek",
-      "date": "2026-07-31",
-      "id": "deepseek:DeepSeek V4 Flash 0731 (max):release",
-      "model": "DeepSeek V4 Flash 0731 (max)",
-      "score": 35,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "alibaba",
-      "date": "2026-08-03",
-      "id": "alibaba:Qwen3.8 Max:release",
-      "model": "Qwen3.8 Max",
-      "score": 40,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "meta",
-      "date": "2026-08-05",
-      "id": "meta:Muse Spark 1.2 (xhigh):release",
-      "model": "Muse Spark 1.2 (xhigh)",
-      "score": 40,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "spacexai",
-      "date": "2026-08-12",
-      "id": "spacexai:Grok 4.6 (high):release",
-      "model": "Grok 4.6 (high)",
-      "score": 44,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "deepseek",
-      "date": "2026-08-13",
-      "id": "deepseek:DeepSeek V4 Pro 0813 (max):release",
-      "model": "DeepSeek V4 Pro 0813 (max)",
-      "score": 36,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "google",
-      "date": "2026-08-13",
-      "id": "google:Gemini 3.7 Flash (high):release",
-      "model": "Gemini 3.7 Flash (high)",
-      "score": 39,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "zhipu",
-      "date": "2026-08-14",
-      "id": "zhipu:GLM-5.3 (max):release",
-      "model": "GLM-5.3 (max)",
-      "score": 45,
+      "date": "2026-08-10",
+      "id": "meta:Muse Glimmer (High):release",
+      "model": "Muse Glimmer (High)",
+      "score": 6,
       "stage": "official",
       "type": "model_release"
     },
@@ -553,52 +343,12 @@
       "type": "availability_change"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "tencent",
-      "date": "2026-08-28",
-      "id": "tencent:Hy4 preview:release",
-      "model": "Hy4 preview",
-      "score": 43.4,
-      "stage": "preview",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-09-01",
       "id": "anthropic:Claude Fable 5.1:release",
       "model": "Claude Fable 5.1",
-      "score": 53,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "alibaba",
-      "date": "2026-09-02",
-      "id": "alibaba:Qwen3.8 Max (0902):release",
-      "model": "Qwen3.8 Max (0902)",
-      "score": 45,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "google",
-      "date": "2026-09-02",
-      "id": "google:Gemini 3.8 Flash (high):release",
-      "model": "Gemini 3.8 Flash (high)",
-      "score": 41,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "meta",
-      "date": "2026-09-02",
-      "id": "meta:Muse Spark 1.3 (max):release",
-      "model": "Muse Spark 1.3 (max)",
-      "score": 48,
+      "score": 66,
       "stage": "official",
       "type": "model_release"
     },
@@ -612,10 +362,10 @@
       "type": "availability_change"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v4.3",
       "company_id": "openai",
       "date": "2026-09-03",
-      "id": "openai:GPT-6 Astra (max):release",
+      "id": "openai:gpt-5.6-sol:replaced-by-astra",
       "model": "GPT-6 Astra (max)",
       "score": 53,
       "stage": "official",
@@ -643,8 +393,8 @@
       "benchmark": "AAII v4.2",
       "company_id": "deepseek",
       "date": "2026-09-04",
-      "id": "deepseek:DeepSeek V4 Pro 0813:bench:AAII v4.2",
-      "model": "DeepSeek V4 Pro 0813",
+      "id": "deepseek:V4 Pro 0813:bench:AAII v4.2",
+      "model": "V4 Pro 0813",
       "score": 42.1,
       "type": "benchmark_upgrade"
     },
@@ -733,8 +483,8 @@
       "benchmark": "AAII v4.3",
       "company_id": "deepseek",
       "date": "2026-09-08",
-      "id": "deepseek:DeepSeek V4 Pro 0813:bench:AAII v4.3",
-      "model": "DeepSeek V4 Pro 0813",
+      "id": "deepseek:V4 Pro 0813:bench:AAII v4.3",
+      "model": "V4 Pro 0813",
       "score": 36,
       "type": "benchmark_upgrade"
     },
@@ -820,37 +570,127 @@
       "type": "benchmark_upgrade"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "deepseek",
-      "date": "2026-09-10",
-      "id": "deepseek:DeepSeek V4.1 Flash (max):release",
-      "model": "DeepSeek V4.1 Flash (max)",
-      "score": 39,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "spacexai",
       "date": "2026-09-21",
-      "id": "spacexai:Grok 4.7 (xhigh):release",
-      "model": "Grok 4.7 (xhigh)",
-      "score": 46,
+      "id": "spacexai:Grok 4.7 (High):release",
+      "model": "Grok 4.7 (High)",
+      "score": 34,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
+      "company_id": "spacexai",
+      "date": "2026-09-21",
+      "id": "spacexai:Grok 4.7 (Low):release",
+      "model": "Grok 4.7 (Low)",
+      "score": 28,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "spacexai",
+      "date": "2026-09-21",
+      "id": "spacexai:Grok 4.7 (Xhigh):release",
+      "model": "Grok 4.7 (Xhigh)",
+      "score": 34,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "xiaomi",
+      "date": "2026-09-21",
+      "id": "xiaomi:MiMo-V2.6-Pro:release",
+      "model": "MiMo-V2.6-Pro",
+      "score": 27,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-09-22",
       "id": "anthropic:Claude Opus 5.5:release",
       "model": "Claude Opus 5.5",
-      "score": 58,
+      "score": 55,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-09-22",
+      "id": "anthropic:Claude Opus 5.5 (Max, Default Fallback):release",
+      "model": "Claude Opus 5.5 (Max, Default Fallback)",
+      "score": 55,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-09-22",
+      "id": "openai:GPT-6 Luna (High):release",
+      "model": "GPT-6 Luna (High)",
+      "score": 19,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-09-22",
+      "id": "openai:GPT-6 Luna (Low):release",
+      "model": "GPT-6 Luna (Low)",
+      "score": 9,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-09-22",
+      "id": "openai:GPT-6 Luna (Max):release",
+      "model": "GPT-6 Luna (Max)",
+      "score": 24,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-09-22",
+      "id": "openai:GPT-6 Luna (Medium):release",
+      "model": "GPT-6 Luna (Medium)",
+      "score": 16,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-09-22",
+      "id": "openai:GPT-6 Luna (Non-reasoning):release",
+      "model": "GPT-6 Luna (Non-reasoning)",
+      "score": 9,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-09-22",
+      "id": "openai:GPT-6 Luna (Xhigh):release",
+      "model": "GPT-6 Luna (Xhigh)",
+      "score": 21,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
       "company_id": "openai",
       "date": "2026-09-22",
       "id": "openai:GPT-6 Luna (max):release",
@@ -860,7 +700,7 @@
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "openai",
       "date": "2026-09-22",
       "id": "openai:GPT-6 Sol (max):release",
@@ -868,25 +708,6 @@
       "score": 48,
       "stage": "official",
       "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "xiaomi",
-      "date": "2026-09-22",
-      "id": "xiaomi:MiMo-V2.6-Pro:release",
-      "model": "MiMo-V2.6-Pro",
-      "score": 46,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "deepseek",
-      "date": "2026-09-27",
-      "id": "deepseek:DeepSeek V4.1 Flash:bench:AAII v4.3.2",
-      "model": "DeepSeek V4.1 Flash",
-      "score": 39,
-      "type": "benchmark_upgrade"
     },
     {
       "benchmark": "AAII v4.3.2",
@@ -952,212 +773,102 @@
       "type": "benchmark_upgrade"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "anthropic",
-      "date": "2026-09-28",
-      "id": "anthropic:Claude Sonnet 5.5 (High, Default Fallback):release",
-      "model": "Claude Sonnet 5.5 (High, Default Fallback)",
-      "score": 47,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "anthropic",
-      "date": "2026-09-28",
-      "id": "anthropic:Claude Sonnet 5.5 (Low, Default Fallback):release",
-      "model": "Claude Sonnet 5.5 (Low, Default Fallback)",
-      "score": 36,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-09-28",
       "id": "anthropic:Claude Sonnet 5.5 (Max, Default Fallback):release",
       "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-      "score": 56,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "anthropic",
-      "date": "2026-09-28",
-      "id": "anthropic:Claude Sonnet 5.5 (Medium, Default Fallback):release",
-      "model": "Claude Sonnet 5.5 (Medium, Default Fallback)",
-      "score": 41,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "anthropic",
-      "date": "2026-09-28",
-      "id": "anthropic:Claude Sonnet 5.5 (Xhigh, Default Fallback):release",
-      "model": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
       "score": 52,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "openai",
-      "date": "2026-09-29",
-      "id": "openai:GPT-6.1 Sol (High):release",
-      "model": "GPT-6.1 Sol (High)",
-      "score": 50,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "openai",
-      "date": "2026-09-29",
-      "id": "openai:GPT-6.1 Sol (Low):release",
-      "model": "GPT-6.1 Sol (Low)",
-      "score": 42,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "openai",
-      "date": "2026-09-29",
-      "id": "openai:GPT-6.1 Sol (Max):release",
-      "model": "GPT-6.1 Sol (Max)",
-      "score": 52,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "openai",
-      "date": "2026-09-29",
-      "id": "openai:GPT-6.1 Sol (Medium):release",
-      "model": "GPT-6.1 Sol (Medium)",
-      "score": 48,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "openai",
-      "date": "2026-09-29",
-      "id": "openai:GPT-6.1 Sol (Xhigh):release",
-      "model": "GPT-6.1 Sol (Xhigh)",
-      "score": 51,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "google",
-      "date": "2026-09-30",
-      "id": "google:Gemini 4 Argon (High):release",
-      "model": "Gemini 4 Argon (High)",
-      "score": 53,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-10-07",
       "id": "anthropic:Claude Haiku 5.5 (High):release",
       "model": "Claude Haiku 5.5 (High)",
-      "score": 38,
+      "score": 26,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-10-07",
       "id": "anthropic:Claude Haiku 5.5 (Low):release",
       "model": "Claude Haiku 5.5 (Low)",
-      "score": 29,
+      "score": 17,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-10-07",
       "id": "anthropic:Claude Haiku 5.5 (Max):release",
       "model": "Claude Haiku 5.5 (Max)",
-      "score": 43,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "anthropic",
-      "date": "2026-10-07",
-      "id": "anthropic:Claude Haiku 5.5 (Medium):release",
-      "model": "Claude Haiku 5.5 (Medium)",
       "score": 34,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-10-07",
+      "id": "anthropic:Claude Haiku 5.5 (Medium):release",
+      "model": "Claude Haiku 5.5 (Medium)",
+      "score": 22,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-10-07",
       "id": "anthropic:Claude Haiku 5.5 (Xhigh):release",
       "model": "Claude Haiku 5.5 (Xhigh)",
-      "score": 41,
+      "score": 31,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
+      "company_id": "meta",
+      "date": "2026-10-12",
+      "id": "meta:Muse Wonder (High):release",
+      "model": "Muse Wonder (High)",
+      "score": 37,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
       "company_id": "meta",
       "date": "2026-10-12",
       "id": "meta:Muse Wonder (Max):release",
       "model": "Muse Wonder (Max)",
-      "score": 52,
+      "score": 40,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "meta",
       "date": "2026-10-12",
       "id": "meta:Muse Wonder Full (Max):release",
       "model": "Muse Wonder Full (Max)",
-      "score": 56,
+      "score": 46,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "meta",
-      "date": "2026-10-15",
-      "id": "meta:Muse Spark Open (Xhigh):release",
-      "model": "Muse Spark Open (Xhigh)",
-      "score": 39,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "deepseek",
       "date": "2026-10-17",
       "id": "deepseek:DeepSeek V4.1 Flash 1017 (Max):release",
       "model": "DeepSeek V4.1 Flash 1017 (Max)",
-      "score": 45,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "minimax",
-      "date": "2026-10-19",
-      "id": "minimax:MiniMax-M3.1-Flash:release",
-      "model": "MiniMax-M3.1-Flash",
-      "score": 42,
+      "score": 31,
       "stage": "official",
       "type": "model_release"
     },
@@ -1171,82 +882,102 @@
       "type": "score_revision"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "moonshot",
       "date": "2026-10-23",
-      "id": "moonshot:Kimi K3.1 Pro:release",
-      "model": "Kimi K3.1 Pro",
-      "score": 55,
+      "id": "moonshot:Kimi K3.1 Pro (Max):release",
+      "model": "Kimi K3.1 Pro (Max)",
+      "score": 43,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "openai",
       "date": "2026-10-26",
       "id": "openai:GPT-6.1 Terra (High):release",
       "model": "GPT-6.1 Terra (High)",
-      "score": 44,
+      "score": 38,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "openai",
       "date": "2026-10-26",
       "id": "openai:GPT-6.1 Terra (Low):release",
       "model": "GPT-6.1 Terra (Low)",
-      "score": 36,
+      "score": 25,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "openai",
       "date": "2026-10-26",
       "id": "openai:GPT-6.1 Terra (Max):release",
       "model": "GPT-6.1 Terra (Max)",
-      "score": 48,
+      "score": 47,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "openai",
       "date": "2026-10-26",
       "id": "openai:GPT-6.1 Terra (Medium):release",
       "model": "GPT-6.1 Terra (Medium)",
+      "score": 34,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-10-26",
+      "id": "openai:GPT-6.1 Terra (Non-reasoning):release",
+      "model": "GPT-6.1 Terra (Non-reasoning)",
+      "score": 28,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-10-26",
+      "id": "openai:GPT-6.1 Terra (Xhigh):release",
+      "model": "GPT-6.1 Terra (Xhigh)",
       "score": 41,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "openai",
-      "date": "2026-10-26",
-      "id": "openai:GPT-6.1 Terra (Non-reasoning):release",
-      "model": "GPT-6.1 Terra (Non-reasoning)",
-      "score": 33,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "openai",
-      "date": "2026-10-26",
-      "id": "openai:GPT-6.1 Terra (Xhigh):release",
-      "model": "GPT-6.1 Terra (Xhigh)",
-      "score": 45,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "google",
       "date": "2026-10-28",
       "id": "google:Gemini 4 Carbon (High):release",
       "model": "Gemini 4 Carbon (High)",
-      "score": 59,
+      "score": 55,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-10-28",
+      "id": "google:Gemini 4 Carbon (Low):release",
+      "model": "Gemini 4 Carbon (Low)",
+      "score": 50,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-10-28",
+      "id": "google:Gemini 4 Carbon (Medium):release",
+      "model": "Gemini 4 Carbon (Medium)",
+      "score": 53,
       "stage": "official",
       "type": "model_release"
     },
@@ -1332,6 +1063,16 @@
       "type": "score_revision"
     },
     {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "tencent",
+      "date": "2026-11-03",
+      "id": "tencent:Tencent Hy4:release",
+      "model": "Tencent Hy4",
+      "score": 32,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
       "benchmark": "AAII v4.3.2",
       "company_id": "deepseek",
       "date": "2026-11-04",
@@ -1350,119 +1091,646 @@
       "type": "score_revision"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-11-09",
+      "id": "anthropic:Claude Fable 5.2:release",
+      "model": "Claude Fable 5.2",
+      "score": 62,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-11-09",
       "id": "anthropic:Claude Fable 5.2 (High, Default Fallback):release",
       "model": "Claude Fable 5.2 (High, Default Fallback)",
-      "score": 62,
+      "score": 58,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
       "company_id": "anthropic",
       "date": "2026-11-09",
       "id": "anthropic:Claude Fable 5.2 (Low, Default Fallback):release",
       "model": "Claude Fable 5.2 (Low, Default Fallback)",
-      "score": 54,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "anthropic",
-      "date": "2026-11-09",
-      "id": "anthropic:Claude Fable 5.2 (Max, Default Fallback):release",
-      "model": "Claude Fable 5.2 (Max, Default Fallback)",
-      "score": 65,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "anthropic",
-      "date": "2026-11-09",
-      "id": "anthropic:Claude Fable 5.2 (Medium, Default Fallback):release",
-      "model": "Claude Fable 5.2 (Medium, Default Fallback)",
-      "score": 56,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "anthropic",
-      "date": "2026-11-09",
-      "id": "anthropic:Claude Fable 5.2 (Xhigh, Default Fallback):release",
-      "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
-      "score": 62,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "meta",
-      "date": "2026-11-09",
-      "id": "meta:Muse Ember (Max):release",
-      "model": "Muse Ember (Max)",
-      "score": 36,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "meta",
-      "date": "2026-11-09",
-      "id": "meta:Muse Ember (Xhigh):release",
-      "model": "Muse Ember (Xhigh)",
-      "score": 34,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "google",
-      "date": "2026-11-12",
-      "id": "google:Gemini 4 Hydrogen (High):release",
-      "model": "Gemini 4 Hydrogen (High)",
       "score": 51,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-11-09",
+      "id": "anthropic:Claude Fable 5.2 (Max, Default Fallback):release",
+      "model": "Claude Fable 5.2 (Max, Default Fallback)",
+      "score": 62,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-11-09",
+      "id": "anthropic:Claude Fable 5.2 (Medium, Default Fallback):release",
+      "model": "Claude Fable 5.2 (Medium, Default Fallback)",
+      "score": 54,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-11-09",
+      "id": "anthropic:Claude Fable 5.2 (Xhigh, Default Fallback):release",
+      "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+      "score": 59,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-11-12",
+      "id": "google:Gemini 4 Hydrogen (High):release",
+      "model": "Gemini 4 Hydrogen (High)",
+      "score": 47,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
       "company_id": "google",
       "date": "2026-11-12",
       "id": "google:Gemini 4 Hydrogen (Low):release",
       "model": "Gemini 4 Hydrogen (Low)",
+      "score": 22,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-11-12",
+      "id": "google:Gemini 4 Hydrogen (Medium):release",
+      "model": "Gemini 4 Hydrogen (Medium)",
+      "score": 36,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-11-12",
+      "id": "google:Gemini 4 Hydrogen (Xhigh):release",
+      "model": "Gemini 4 Hydrogen (Xhigh)",
+      "score": 51,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "alibaba",
+      "date": "2026-11-16",
+      "id": "alibaba:Qwen4 Max:release",
+      "model": "Qwen4 Max",
+      "score": 39,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-11-17",
+      "id": "openai:GPT-6.2 Sol (High):release",
+      "model": "GPT-6.2 Sol (High)",
+      "score": 51,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-11-17",
+      "id": "openai:GPT-6.2 Sol (Low):release",
+      "model": "GPT-6.2 Sol (Low)",
+      "score": 36,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-11-17",
+      "id": "openai:GPT-6.2 Sol (Max):release",
+      "model": "GPT-6.2 Sol (Max)",
+      "score": 54,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-11-17",
+      "id": "openai:GPT-6.2 Sol (Medium):release",
+      "model": "GPT-6.2 Sol (Medium)",
+      "score": 48,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-11-17",
+      "id": "openai:GPT-6.2 Sol (Xhigh):release",
+      "model": "GPT-6.2 Sol (Xhigh)",
+      "score": 52,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-11-18",
+      "id": "google:Gemini 4 Neon (High):release",
+      "model": "Gemini 4 Neon (High)",
+      "score": 57,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-11-18",
+      "id": "google:Gemini 4 Neon (Low):release",
+      "model": "Gemini 4 Neon (Low)",
+      "score": 39,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-11-18",
+      "id": "google:Gemini 4 Neon (Medium):release",
+      "model": "Gemini 4 Neon (Medium)",
+      "score": 51,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-11-18",
+      "id": "google:Gemini 4 Neon (Xhigh):release",
+      "model": "Gemini 4 Neon (Xhigh)",
+      "score": 59,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "zhipu",
+      "date": "2026-12-02",
+      "id": "zhipu:GLM-5.4 (Low):release",
+      "model": "GLM-5.4 (Low)",
       "score": 27,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
+      "benchmark": "AAII v5.1.1",
+      "company_id": "zhipu",
+      "date": "2026-12-02",
+      "id": "zhipu:GLM-5.4 (Max):release",
+      "model": "GLM-5.4 (Max)",
+      "score": 37,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "minimax",
+      "date": "2026-12-03",
+      "id": "minimax:MiniMax-M4 (Low):release",
+      "model": "MiniMax-M4 (Low)",
+      "score": 38,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "minimax",
+      "date": "2026-12-03",
+      "id": "minimax:MiniMax-M4 (Max):release",
+      "model": "MiniMax-M4 (Max)",
+      "score": 43,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "alibaba",
+      "date": "2026-12-04",
+      "id": "alibaba:Qwen4 35B A3B (Non-reasoning):release",
+      "model": "Qwen4 35B A3B (Non-reasoning)",
+      "score": 14,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "alibaba",
+      "date": "2026-12-04",
+      "id": "alibaba:Qwen4 35B A3B (Xhigh):release",
+      "model": "Qwen4 35B A3B (Xhigh)",
+      "score": 24,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "meta",
+      "date": "2026-12-08",
+      "id": "meta:Muse Ember 1.1 (High):release",
+      "model": "Muse Ember 1.1 (High)",
+      "score": 34,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "meta",
+      "date": "2026-12-08",
+      "id": "meta:Muse Ember 1.1 (Max):release",
+      "model": "Muse Ember 1.1 (Max)",
+      "score": 37,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "meta",
+      "date": "2026-12-08",
+      "id": "meta:Muse Ember 1.1 (Xhigh):release",
+      "model": "Muse Ember 1.1 (Xhigh)",
+      "score": 36,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-12-11",
+      "id": "openai:GPT-6.3 Astra (High):release",
+      "model": "GPT-6.3 Astra (High)",
+      "score": 58,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-12-11",
+      "id": "openai:GPT-6.3 Astra (Low):release",
+      "model": "GPT-6.3 Astra (Low)",
+      "score": 39,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-12-11",
+      "id": "openai:GPT-6.3 Astra (Max):release",
+      "model": "GPT-6.3 Astra (Max)",
+      "score": 61,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-12-11",
+      "id": "openai:GPT-6.3 Astra (Medium):release",
+      "model": "GPT-6.3 Astra (Medium)",
+      "score": 54,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-12-11",
+      "id": "openai:GPT-6.3 Astra (Persistent):release",
+      "model": "GPT-6.3 Astra (Persistent)",
+      "score": 61,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "openai",
+      "date": "2026-12-11",
+      "id": "openai:GPT-6.3 Astra (Xhigh):release",
+      "model": "GPT-6.3 Astra (Xhigh)",
+      "score": 59,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "deepseek",
+      "date": "2026-12-14",
+      "id": "deepseek:DeepSeek V4.1 Flash 1214 (High):release",
+      "model": "DeepSeek V4.1 Flash 1214 (High)",
+      "score": 37,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "deepseek",
+      "date": "2026-12-14",
+      "id": "deepseek:DeepSeek V4.1 Flash 1214 (Low):release",
+      "model": "DeepSeek V4.1 Flash 1214 (Low)",
+      "score": 35,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "deepseek",
+      "date": "2026-12-14",
+      "id": "deepseek:DeepSeek V4.1 Flash 1214 (Max):release",
+      "model": "DeepSeek V4.1 Flash 1214 (Max)",
+      "score": 40,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "deepseek",
+      "date": "2026-12-14",
+      "id": "deepseek:DeepSeek V4.1 Flash 1214 (Non-reasoning):release",
+      "model": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+      "score": 25,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
       "company_id": "google",
-      "date": "2026-11-12",
-      "id": "google:Gemini 4 Hydrogen (Medium):release",
-      "model": "Gemini 4 Hydrogen (Medium)",
+      "date": "2026-12-18",
+      "id": "google:Gemini Helium (High):release",
+      "model": "Gemini Helium (High)",
+      "score": 50,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-12-18",
+      "id": "google:Gemini Helium (Low):release",
+      "model": "Gemini Helium (Low)",
+      "score": 25,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-12-18",
+      "id": "google:Gemini Helium (Medium):release",
+      "model": "Gemini Helium (Medium)",
+      "score": 40,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-12-18",
+      "id": "google:Gemini Helium (Minimal):release",
+      "model": "Gemini Helium (Minimal)",
+      "score": 21,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "google",
+      "date": "2026-12-18",
+      "id": "google:Gemini Helium (Xhigh):release",
+      "model": "Gemini Helium (Xhigh)",
+      "score": 55,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "meta",
+      "date": "2026-12-18",
+      "id": "meta:Muse Glimmer 1.5 (Xhigh):release",
+      "model": "Muse Glimmer 1.5 (Xhigh)",
+      "score": 31,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-12-21",
+      "id": "anthropic:Claude Opus 5.6:release",
+      "model": "Claude Opus 5.6",
+      "score": 65,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-12-21",
+      "id": "anthropic:Claude Opus 5.6 (High, Default Fallback):release",
+      "model": "Claude Opus 5.6 (High, Default Fallback)",
+      "score": 61,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-12-21",
+      "id": "anthropic:Claude Opus 5.6 (Low, Default Fallback):release",
+      "model": "Claude Opus 5.6 (Low, Default Fallback)",
+      "score": 59,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-12-21",
+      "id": "anthropic:Claude Opus 5.6 (Max, Default Fallback):release",
+      "model": "Claude Opus 5.6 (Max, Default Fallback)",
+      "score": 65,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-12-21",
+      "id": "anthropic:Claude Opus 5.6 (Medium, Default Fallback):release",
+      "model": "Claude Opus 5.6 (Medium, Default Fallback)",
+      "score": 59,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-12-21",
+      "id": "anthropic:Claude Opus 5.6 (Xhigh, Default Fallback):release",
+      "model": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "score": 62,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-12-21",
+      "id": "anthropic:Claude Sonnet 5.6 (High, Default Fallback):release",
+      "model": "Claude Sonnet 5.6 (High, Default Fallback)",
+      "score": 54,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-12-21",
+      "id": "anthropic:Claude Sonnet 5.6 (Low, Default Fallback):release",
+      "model": "Claude Sonnet 5.6 (Low, Default Fallback)",
+      "score": 46,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-12-21",
+      "id": "anthropic:Claude Sonnet 5.6 (Max, Default Fallback):release",
+      "model": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "score": 59,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-12-21",
+      "id": "anthropic:Claude Sonnet 5.6 (Medium, Default Fallback):release",
+      "model": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+      "score": 49,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "anthropic",
+      "date": "2026-12-21",
+      "id": "anthropic:Claude Sonnet 5.6 (Xhigh, Default Fallback):release",
+      "model": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+      "score": 57,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "moonshot",
+      "date": "2026-12-21",
+      "id": "moonshot:Kimi K3.2 Flash (High):release",
+      "model": "Kimi K3.2 Flash (High)",
+      "score": 39,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "moonshot",
+      "date": "2026-12-21",
+      "id": "moonshot:Kimi K3.2 Flash (Low):release",
+      "model": "Kimi K3.2 Flash (Low)",
+      "score": 28,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "moonshot",
+      "date": "2026-12-21",
+      "id": "moonshot:Kimi K3.2 Flash (Max):release",
+      "model": "Kimi K3.2 Flash (Max)",
+      "score": 44,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "moonshot",
+      "date": "2026-12-21",
+      "id": "moonshot:Kimi K3.2 Flash (Medium):release",
+      "model": "Kimi K3.2 Flash (Medium)",
+      "score": 33,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "moonshot",
+      "date": "2026-12-21",
+      "id": "moonshot:Kimi K3.2 Flash (Xhigh):release",
+      "model": "Kimi K3.2 Flash (Xhigh)",
       "score": 41,
       "stage": "official",
       "type": "model_release"
     },
     {
-      "benchmark": "AAII v4.3.2",
-      "company_id": "google",
-      "date": "2026-11-12",
-      "id": "google:Gemini 4 Hydrogen (Xhigh):release",
-      "model": "Gemini 4 Hydrogen (Xhigh)",
-      "score": 54,
-      "stage": "official",
-      "type": "model_release"
+      "benchmark": "AAII v5.1.1",
+      "company_id": "meta",
+      "date": "2026-12-29",
+      "id": "meta:Muse Wonder Full:bench:AAII v5.1.1",
+      "model": "Muse Wonder Full",
+      "score": 46,
+      "type": "benchmark_upgrade"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "spacexai",
+      "date": "2026-12-29",
+      "id": "spacexai:Grok 4.7:bench:AAII v5.1.1",
+      "model": "Grok 4.7",
+      "score": 34,
+      "type": "benchmark_upgrade"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "xiaomi",
+      "date": "2026-12-29",
+      "id": "xiaomi:MiMo-V2.6-Pro:bench:AAII v5.1.1",
+      "model": "MiMo-V2.6-Pro",
+      "score": 27,
+      "type": "benchmark_upgrade"
     }
   ],
   "meta": {
-    "as_of": "2026-12-26",
-    "benchmark": "AAII v4.3.2",
+    "as_of": "2026-12-29",
+    "benchmark": "AAII v5.1.1",
     "note": "事件流；benchmark_upgrade = 同一模型换了评测版本（口径变更，不是能力变化）"
   }
 }

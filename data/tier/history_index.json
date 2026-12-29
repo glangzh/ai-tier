@@ -1,11 +1,38 @@
 {
   "snapshots": [
     {
+      "as_of": "2026-12-29",
+      "benchmark": "AAII v5.1.1",
+      "file": "history/2026-12-29.json",
+      "generated_at": "2026-12-29T08:08:00",
+      "latest": true,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-12-28",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-12-28.json",
+      "generated_at": "2026-12-28T08:06:31",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
+      "as_of": "2026-12-27",
+      "benchmark": "AAII v4.3.2",
+      "file": "history/2026-12-27.json",
+      "generated_at": "2026-12-27T08:08:04",
+      "latest": false,
+      "rows": 12,
+      "verified": true
+    },
+    {
       "as_of": "2026-12-26",
       "benchmark": "AAII v4.3.2",
       "file": "history/2026-12-26.json",
       "generated_at": "2026-12-26T20:14:02",
-      "latest": true,
+      "latest": false,
       "rows": 12,
       "verified": true
     },
