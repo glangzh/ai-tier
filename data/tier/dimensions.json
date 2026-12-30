@@ -51,7 +51,7 @@
     }
   ],
   "meta": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "benchmark": "AAII v5.1.1",
     "frontier": {
       "date": "2026-12-21",
@@ -178,8 +178,8 @@
         "agent": {
           "anchor_gens": 2,
           "beyond_pool": true,
-          "gap_days": 2646,
-          "score": 60.1,
+          "gap_days": 2237,
+          "score": 60,
           "status": "estimated"
         },
         "analysis": {
@@ -402,8 +402,8 @@
         "agent": {
           "anchor_gens": 2,
           "beyond_pool": true,
-          "gap_days": 1136,
-          "score": 64.5,
+          "gap_days": 1060,
+          "score": 64.1,
           "status": "estimated"
         },
         "analysis": {
@@ -570,7 +570,7 @@
         "agent": {
           "anchor_gens": 2,
           "beyond_pool": true,
-          "gap_days": 1440,
+          "gap_days": 1214,
           "score": 63.6,
           "status": "estimated"
         },

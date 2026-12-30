@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "source": {
     "name": "Artificial Analysis",
     "url": "https://artificialanalysis.ai/leaderboards/models",
@@ -17,8 +17,8 @@
       "openWeights": false,
       "intelligence": 65,
       "costPerTaskUsd": 11.54,
-      "outputTokensPerSecond": 124,
-      "timeToFirstTokenSeconds": 163.23,
+      "outputTokensPerSecond": 123,
+      "timeToFirstTokenSeconds": 169.77,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 4,
       "outputUsdPerMillion": 20
@@ -31,8 +31,8 @@
       "openWeights": false,
       "intelligence": 62,
       "costPerTaskUsd": 3.48,
-      "outputTokensPerSecond": 118,
-      "timeToFirstTokenSeconds": 25.45,
+      "outputTokensPerSecond": 117,
+      "timeToFirstTokenSeconds": 26.51,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 4,
       "outputUsdPerMillion": 20
@@ -45,8 +45,8 @@
       "openWeights": false,
       "intelligence": 62,
       "costPerTaskUsd": 32.67,
-      "outputTokensPerSecond": 107,
-      "timeToFirstTokenSeconds": 254.12,
+      "outputTokensPerSecond": 108,
+      "timeToFirstTokenSeconds": 266.76,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 8,
       "outputUsdPerMillion": 40
@@ -59,8 +59,8 @@
       "openWeights": false,
       "intelligence": 61,
       "costPerTaskUsd": 2.2,
-      "outputTokensPerSecond": 117,
-      "timeToFirstTokenSeconds": 14.06,
+      "outputTokensPerSecond": 118,
+      "timeToFirstTokenSeconds": 15.24,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 4,
       "outputUsdPerMillion": 20
@@ -74,7 +74,7 @@
       "intelligence": 61,
       "costPerTaskUsd": 8.71,
       "outputTokensPerSecond": 55,
-      "timeToFirstTokenSeconds": 155.67,
+      "timeToFirstTokenSeconds": 162.53,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 8,
       "outputUsdPerMillion": 40
@@ -88,7 +88,7 @@
       "intelligence": 61,
       "costPerTaskUsd": 30.53,
       "outputTokensPerSecond": 54,
-      "timeToFirstTokenSeconds": 224,
+      "timeToFirstTokenSeconds": 226.03,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 8,
       "outputUsdPerMillion": 40
@@ -102,7 +102,7 @@
       "intelligence": 59,
       "costPerTaskUsd": 1.44,
       "outputTokensPerSecond": 116,
-      "timeToFirstTokenSeconds": 9.52,
+      "timeToFirstTokenSeconds": 10,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 4,
       "outputUsdPerMillion": 20
@@ -116,7 +116,7 @@
       "intelligence": 59,
       "costPerTaskUsd": 1.62,
       "outputTokensPerSecond": 119,
-      "timeToFirstTokenSeconds": 11.65,
+      "timeToFirstTokenSeconds": 11.71,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 4,
       "outputUsdPerMillion": 20
@@ -130,7 +130,7 @@
       "intelligence": 59,
       "costPerTaskUsd": 3.38,
       "outputTokensPerSecond": 52,
-      "timeToFirstTokenSeconds": 42.29,
+      "timeToFirstTokenSeconds": 44.09,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 8,
       "outputUsdPerMillion": 40
@@ -143,8 +143,8 @@
       "openWeights": false,
       "intelligence": 59,
       "costPerTaskUsd": 7.96,
-      "outputTokensPerSecond": 170,
-      "timeToFirstTokenSeconds": 124.18,
+      "outputTokensPerSecond": 168,
+      "timeToFirstTokenSeconds": 134.04,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
@@ -157,8 +157,8 @@
       "openWeights": false,
       "intelligence": 59,
       "costPerTaskUsd": 10.81,
-      "outputTokensPerSecond": 113,
-      "timeToFirstTokenSeconds": 51.13,
+      "outputTokensPerSecond": 117,
+      "timeToFirstTokenSeconds": 52.77,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 3,
       "outputUsdPerMillion": 15
@@ -172,7 +172,7 @@
       "intelligence": 59,
       "costPerTaskUsd": 18.22,
       "outputTokensPerSecond": 108,
-      "timeToFirstTokenSeconds": 70.69,
+      "timeToFirstTokenSeconds": 82.89,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 8,
       "outputUsdPerMillion": 40
@@ -186,7 +186,7 @@
       "intelligence": 58,
       "costPerTaskUsd": 2.39,
       "outputTokensPerSecond": 57,
-      "timeToFirstTokenSeconds": 13.59,
+      "timeToFirstTokenSeconds": 14.96,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 8,
       "outputUsdPerMillion": 40
@@ -199,8 +199,8 @@
       "openWeights": false,
       "intelligence": 58,
       "costPerTaskUsd": 11,
-      "outputTokensPerSecond": 108,
-      "timeToFirstTokenSeconds": 32.6,
+      "outputTokensPerSecond": 109,
+      "timeToFirstTokenSeconds": 32.1,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 8,
       "outputUsdPerMillion": 40
@@ -214,7 +214,7 @@
       "intelligence": 57,
       "costPerTaskUsd": 2.84,
       "outputTokensPerSecond": 160,
-      "timeToFirstTokenSeconds": 38.4,
+      "timeToFirstTokenSeconds": 39.25,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
@@ -227,8 +227,8 @@
       "openWeights": false,
       "intelligence": 57,
       "costPerTaskUsd": 4.36,
-      "outputTokensPerSecond": 118,
-      "timeToFirstTokenSeconds": 26.49,
+      "outputTokensPerSecond": 120,
+      "timeToFirstTokenSeconds": 25.72,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 3,
       "outputUsdPerMillion": 15
@@ -242,7 +242,7 @@
       "intelligence": 55,
       "costPerTaskUsd": 3.8,
       "outputTokensPerSecond": 217,
-      "timeToFirstTokenSeconds": 31.59,
+      "timeToFirstTokenSeconds": 31.25,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1.5,
       "outputUsdPerMillion": 7.5
@@ -255,8 +255,8 @@
       "openWeights": false,
       "intelligence": 55,
       "costPerTaskUsd": 8.75,
-      "outputTokensPerSecond": 76,
-      "timeToFirstTokenSeconds": 60.44,
+      "outputTokensPerSecond": 73,
+      "timeToFirstTokenSeconds": 60.02,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 4,
       "outputUsdPerMillion": 20
@@ -269,8 +269,8 @@
       "openWeights": false,
       "intelligence": 54,
       "costPerTaskUsd": 1.14,
-      "outputTokensPerSecond": 83,
-      "timeToFirstTokenSeconds": 77.8,
+      "outputTokensPerSecond": 82,
+      "timeToFirstTokenSeconds": 80.9,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
@@ -284,7 +284,7 @@
       "intelligence": 54,
       "costPerTaskUsd": 1.2,
       "outputTokensPerSecond": 58,
-      "timeToFirstTokenSeconds": 3.07,
+      "timeToFirstTokenSeconds": 3.04,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 8,
       "outputUsdPerMillion": 40
@@ -298,7 +298,7 @@
       "intelligence": 54,
       "costPerTaskUsd": 1.42,
       "outputTokensPerSecond": 159,
-      "timeToFirstTokenSeconds": 18.47,
+      "timeToFirstTokenSeconds": 18.77,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
@@ -311,8 +311,8 @@
       "openWeights": false,
       "intelligence": 54,
       "costPerTaskUsd": 4.57,
-      "outputTokensPerSecond": 108,
-      "timeToFirstTokenSeconds": 12.32,
+      "outputTokensPerSecond": 107,
+      "timeToFirstTokenSeconds": 12.82,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 8,
       "outputUsdPerMillion": 40
@@ -325,8 +325,8 @@
       "openWeights": false,
       "intelligence": 53,
       "costPerTaskUsd": 7.45,
-      "outputTokensPerSecond": 77,
-      "timeToFirstTokenSeconds": 21.68,
+      "outputTokensPerSecond": 79,
+      "timeToFirstTokenSeconds": 22.5,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 4,
       "outputUsdPerMillion": 20
@@ -339,8 +339,8 @@
       "openWeights": false,
       "intelligence": 52,
       "costPerTaskUsd": 0.73,
-      "outputTokensPerSecond": 80,
-      "timeToFirstTokenSeconds": 33.88,
+      "outputTokensPerSecond": 79,
+      "timeToFirstTokenSeconds": 37.17,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
@@ -353,8 +353,8 @@
       "openWeights": false,
       "intelligence": 51,
       "costPerTaskUsd": 0.65,
-      "outputTokensPerSecond": 79,
-      "timeToFirstTokenSeconds": 11.31,
+      "outputTokensPerSecond": 78,
+      "timeToFirstTokenSeconds": 12.06,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
@@ -368,7 +368,7 @@
       "intelligence": 51,
       "costPerTaskUsd": 3.58,
       "outputTokensPerSecond": 126,
-      "timeToFirstTokenSeconds": 19.6,
+      "timeToFirstTokenSeconds": 19.38,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 3,
       "outputUsdPerMillion": 15
@@ -382,7 +382,7 @@
       "intelligence": 51,
       "costPerTaskUsd": 3.74,
       "outputTokensPerSecond": 106,
-      "timeToFirstTokenSeconds": 8.53,
+      "timeToFirstTokenSeconds": 8.73,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 8,
       "outputUsdPerMillion": 40
@@ -395,8 +395,8 @@
       "openWeights": false,
       "intelligence": 51,
       "costPerTaskUsd": 3.74,
-      "outputTokensPerSecond": 181,
-      "timeToFirstTokenSeconds": 52.89,
+      "outputTokensPerSecond": 183,
+      "timeToFirstTokenSeconds": 51.37,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1.5,
       "outputUsdPerMillion": 7.5
@@ -409,8 +409,8 @@
       "openWeights": false,
       "intelligence": 50,
       "costPerTaskUsd": 2.25,
-      "outputTokensPerSecond": 220,
-      "timeToFirstTokenSeconds": 15.08,
+      "outputTokensPerSecond": 219,
+      "timeToFirstTokenSeconds": 15.33,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1.5,
       "outputUsdPerMillion": 7.5
@@ -423,8 +423,8 @@
       "openWeights": false,
       "intelligence": 50,
       "costPerTaskUsd": 8.05,
-      "outputTokensPerSecond": 74,
-      "timeToFirstTokenSeconds": 6.47,
+      "outputTokensPerSecond": 75,
+      "timeToFirstTokenSeconds": 6.31,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 4,
       "outputUsdPerMillion": 20
@@ -438,7 +438,7 @@
       "intelligence": 49,
       "costPerTaskUsd": 0.74,
       "outputTokensPerSecond": 157,
-      "timeToFirstTokenSeconds": 8.43,
+      "timeToFirstTokenSeconds": 8.59,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
@@ -452,7 +452,7 @@
       "intelligence": 48,
       "costPerTaskUsd": 0.47,
       "outputTokensPerSecond": 78,
-      "timeToFirstTokenSeconds": 2.56,
+      "timeToFirstTokenSeconds": 2.59,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
@@ -465,8 +465,8 @@
       "openWeights": false,
       "intelligence": 47,
       "costPerTaskUsd": 1.08,
-      "outputTokensPerSecond": 75,
-      "timeToFirstTokenSeconds": 160.26,
+      "outputTokensPerSecond": 74,
+      "timeToFirstTokenSeconds": 166.4,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1,
       "outputUsdPerMillion": 5
@@ -480,7 +480,7 @@
       "intelligence": 47,
       "costPerTaskUsd": 2.19,
       "outputTokensPerSecond": 191,
-      "timeToFirstTokenSeconds": 13.46,
+      "timeToFirstTokenSeconds": 13.07,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1.5,
       "outputUsdPerMillion": 7.5
@@ -494,7 +494,7 @@
       "intelligence": 46,
       "costPerTaskUsd": 0.56,
       "outputTokensPerSecond": 157,
-      "timeToFirstTokenSeconds": 6.92,
+      "timeToFirstTokenSeconds": 7,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
@@ -507,8 +507,8 @@
       "openWeights": false,
       "intelligence": 44,
       "costPerTaskUsd": 1.64,
-      "outputTokensPerSecond": 139,
-      "timeToFirstTokenSeconds": 2.18,
+      "outputTokensPerSecond": 141,
+      "timeToFirstTokenSeconds": 2.31,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.3,
       "outputUsdPerMillion": 1.2
@@ -521,8 +521,8 @@
       "openWeights": false,
       "intelligence": 43,
       "costPerTaskUsd": 1.8,
-      "outputTokensPerSecond": 75,
-      "timeToFirstTokenSeconds": 1.24,
+      "outputTokensPerSecond": 76,
+      "timeToFirstTokenSeconds": 1.23,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.8,
       "outputUsdPerMillion": 3.1
@@ -536,7 +536,7 @@
       "intelligence": 43,
       "costPerTaskUsd": 4.55,
       "outputTokensPerSecond": 35,
-      "timeToFirstTokenSeconds": 3.83,
+      "timeToFirstTokenSeconds": 3.77,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
@@ -550,7 +550,7 @@
       "intelligence": 41,
       "costPerTaskUsd": 0.46,
       "outputTokensPerSecond": 70,
-      "timeToFirstTokenSeconds": 34.25,
+      "timeToFirstTokenSeconds": 34.71,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1,
       "outputUsdPerMillion": 5
@@ -563,8 +563,8 @@
       "openWeights": false,
       "intelligence": 41,
       "costPerTaskUsd": 0.96,
-      "outputTokensPerSecond": 151,
-      "timeToFirstTokenSeconds": 2.11,
+      "outputTokensPerSecond": 152,
+      "timeToFirstTokenSeconds": 2.15,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.3,
       "outputUsdPerMillion": 1.2
@@ -577,8 +577,8 @@
       "openWeights": true,
       "intelligence": 41,
       "costPerTaskUsd": 4.58,
-      "outputTokensPerSecond": 188,
-      "timeToFirstTokenSeconds": 2.36,
+      "outputTokensPerSecond": 205,
+      "timeToFirstTokenSeconds": 2.37,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.35,
       "outputUsdPerMillion": 1.4
@@ -591,8 +591,8 @@
       "openWeights": false,
       "intelligence": 40,
       "costPerTaskUsd": 0.91,
-      "outputTokensPerSecond": 224,
-      "timeToFirstTokenSeconds": 7.49,
+      "outputTokensPerSecond": 222,
+      "timeToFirstTokenSeconds": 7.61,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1.5,
       "outputUsdPerMillion": 7.5
@@ -605,8 +605,8 @@
       "openWeights": true,
       "intelligence": 40,
       "costPerTaskUsd": 1.17,
-      "outputTokensPerSecond": 215,
-      "timeToFirstTokenSeconds": 0.81,
+      "outputTokensPerSecond": 221,
+      "timeToFirstTokenSeconds": 0.79,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.3,
       "outputUsdPerMillion": 1.2
@@ -620,7 +620,7 @@
       "intelligence": 40,
       "costPerTaskUsd": 8.32,
       "outputTokensPerSecond": 257,
-      "timeToFirstTokenSeconds": 9.69,
+      "timeToFirstTokenSeconds": 9.92,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 4,
       "outputUsdPerMillion": 20
@@ -634,7 +634,7 @@
       "intelligence": 39,
       "costPerTaskUsd": 0.41,
       "outputTokensPerSecond": 54,
-      "timeToFirstTokenSeconds": 2.09,
+      "timeToFirstTokenSeconds": 2.13,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 8,
       "outputUsdPerMillion": 40
@@ -647,8 +647,8 @@
       "openWeights": false,
       "intelligence": 39,
       "costPerTaskUsd": 0.8,
-      "outputTokensPerSecond": 155,
-      "timeToFirstTokenSeconds": 1.88,
+      "outputTokensPerSecond": 153,
+      "timeToFirstTokenSeconds": 1.83,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.3,
       "outputUsdPerMillion": 1.2
@@ -662,7 +662,7 @@
       "intelligence": 39,
       "costPerTaskUsd": 1.02,
       "outputTokensPerSecond": 121,
-      "timeToFirstTokenSeconds": 13.68,
+      "timeToFirstTokenSeconds": 13.43,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 3,
       "outputUsdPerMillion": 15
@@ -675,8 +675,8 @@
       "openWeights": false,
       "intelligence": 39,
       "costPerTaskUsd": 2.38,
-      "outputTokensPerSecond": 85,
-      "timeToFirstTokenSeconds": 2.95,
+      "outputTokensPerSecond": 86,
+      "timeToFirstTokenSeconds": 2.87,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1.5,
       "outputUsdPerMillion": 4.5
@@ -690,7 +690,7 @@
       "intelligence": 38,
       "costPerTaskUsd": 0.31,
       "outputTokensPerSecond": 69,
-      "timeToFirstTokenSeconds": 10.65,
+      "timeToFirstTokenSeconds": 10.98,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1,
       "outputUsdPerMillion": 5
@@ -703,8 +703,8 @@
       "openWeights": false,
       "intelligence": 38,
       "costPerTaskUsd": 0.92,
-      "outputTokensPerSecond": 139,
-      "timeToFirstTokenSeconds": 66.98,
+      "outputTokensPerSecond": 140,
+      "timeToFirstTokenSeconds": 65.42,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.1,
       "outputUsdPerMillion": 0.5
@@ -718,7 +718,7 @@
       "intelligence": 38,
       "costPerTaskUsd": 1.19,
       "outputTokensPerSecond": 76,
-      "timeToFirstTokenSeconds": 1.12,
+      "timeToFirstTokenSeconds": 1.15,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.8,
       "outputUsdPerMillion": 3.1
@@ -731,8 +731,8 @@
       "openWeights": false,
       "intelligence": 37,
       "costPerTaskUsd": 0.09,
-      "outputTokensPerSecond": 294,
-      "timeToFirstTokenSeconds": 12.64,
+      "outputTokensPerSecond": 285,
+      "timeToFirstTokenSeconds": 15.63,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.07,
       "outputUsdPerMillion": 0.35
@@ -746,7 +746,7 @@
       "intelligence": 37,
       "costPerTaskUsd": 0.97,
       "outputTokensPerSecond": 165,
-      "timeToFirstTokenSeconds": 1.19,
+      "timeToFirstTokenSeconds": 1.21,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.21,
       "outputUsdPerMillion": 0.6
@@ -760,7 +760,7 @@
       "intelligence": 37,
       "costPerTaskUsd": 1.14,
       "outputTokensPerSecond": 225,
-      "timeToFirstTokenSeconds": 0.82,
+      "timeToFirstTokenSeconds": 0.8,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.3,
       "outputUsdPerMillion": 1.2
@@ -788,7 +788,7 @@
       "intelligence": 37,
       "costPerTaskUsd": 5.64,
       "outputTokensPerSecond": 246,
-      "timeToFirstTokenSeconds": 5.43,
+      "timeToFirstTokenSeconds": 5.41,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 4,
       "outputUsdPerMillion": 20
@@ -801,8 +801,8 @@
       "openWeights": true,
       "intelligence": 37,
       "costPerTaskUsd": 9.25,
-      "outputTokensPerSecond": 109,
-      "timeToFirstTokenSeconds": 2.3,
+      "outputTokensPerSecond": 110,
+      "timeToFirstTokenSeconds": 2.29,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1.4,
       "outputUsdPerMillion": 4.4
@@ -816,7 +816,7 @@
       "intelligence": 36,
       "costPerTaskUsd": 0.22,
       "outputTokensPerSecond": 75,
-      "timeToFirstTokenSeconds": 1.25,
+      "timeToFirstTokenSeconds": 1.3,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 10
@@ -829,8 +829,8 @@
       "openWeights": false,
       "intelligence": 36,
       "costPerTaskUsd": 0.95,
-      "outputTokensPerSecond": 190,
-      "timeToFirstTokenSeconds": 10.76,
+      "outputTokensPerSecond": 189,
+      "timeToFirstTokenSeconds": 10.85,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1.5,
       "outputUsdPerMillion": 7.5
@@ -843,8 +843,8 @@
       "openWeights": false,
       "intelligence": 34,
       "costPerTaskUsd": 0.2,
-      "outputTokensPerSecond": 70,
-      "timeToFirstTokenSeconds": 4.86,
+      "outputTokensPerSecond": 69,
+      "timeToFirstTokenSeconds": 5.03,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 1,
       "outputUsdPerMillion": 5
@@ -857,8 +857,8 @@
       "openWeights": false,
       "intelligence": 34,
       "costPerTaskUsd": 2.28,
-      "outputTokensPerSecond": 256,
-      "timeToFirstTokenSeconds": 187.52,
+      "outputTokensPerSecond": 255,
+      "timeToFirstTokenSeconds": 186.81,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.1,
       "outputUsdPerMillion": 0.5
@@ -872,7 +872,7 @@
       "intelligence": 34,
       "costPerTaskUsd": 13.13,
       "outputTokensPerSecond": 69,
-      "timeToFirstTokenSeconds": 50.74,
+      "timeToFirstTokenSeconds": 48.24,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 6
@@ -885,8 +885,8 @@
       "openWeights": false,
       "intelligence": 34,
       "costPerTaskUsd": 16.07,
-      "outputTokensPerSecond": 67,
-      "timeToFirstTokenSeconds": 57.75,
+      "outputTokensPerSecond": 69,
+      "timeToFirstTokenSeconds": 61.65,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 6
@@ -899,8 +899,8 @@
       "openWeights": false,
       "intelligence": 31,
       "costPerTaskUsd": 1.33,
-      "outputTokensPerSecond": 242,
-      "timeToFirstTokenSeconds": 48.48,
+      "outputTokensPerSecond": 241,
+      "timeToFirstTokenSeconds": 53.92,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.1,
       "outputUsdPerMillion": 0.5
@@ -913,8 +913,8 @@
       "openWeights": false,
       "intelligence": 28,
       "costPerTaskUsd": 4.38,
-      "outputTokensPerSecond": 69,
-      "timeToFirstTokenSeconds": 12.34,
+      "outputTokensPerSecond": 68,
+      "timeToFirstTokenSeconds": 12.72,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 2,
       "outputUsdPerMillion": 6
@@ -942,7 +942,7 @@
       "intelligence": 26,
       "costPerTaskUsd": 0.84,
       "outputTokensPerSecond": 230,
-      "timeToFirstTokenSeconds": 21.48,
+      "timeToFirstTokenSeconds": 22.8,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.1,
       "outputUsdPerMillion": 0.5
@@ -955,8 +955,8 @@
       "openWeights": false,
       "intelligence": 24,
       "costPerTaskUsd": 0.27,
-      "outputTokensPerSecond": 139,
-      "timeToFirstTokenSeconds": 58.81,
+      "outputTokensPerSecond": 140,
+      "timeToFirstTokenSeconds": 61.28,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.1,
       "outputUsdPerMillion": 0.5
@@ -969,8 +969,8 @@
       "openWeights": true,
       "intelligence": 24,
       "costPerTaskUsd": 1.79,
-      "outputTokensPerSecond": 111,
-      "timeToFirstTokenSeconds": 2.21,
+      "outputTokensPerSecond": 110,
+      "timeToFirstTokenSeconds": 2.05,
       "endToEndSeconds": null,
       "inputUsdPerMillion": 0.7,
       "outputUsdPerMillion": 2.1

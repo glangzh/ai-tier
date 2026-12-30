@@ -1,11 +1,20 @@
 {
   "snapshots": [
     {
+      "as_of": "2026-12-30",
+      "benchmark": "AAII v5.1.1",
+      "file": "history/2026-12-30.json",
+      "generated_at": "2026-12-30T08:07:59",
+      "latest": true,
+      "rows": 12,
+      "verified": true
+    },
+    {
       "as_of": "2026-12-29",
       "benchmark": "AAII v5.1.1",
       "file": "history/2026-12-29.json",
       "generated_at": "2026-12-29T08:08:00",
-      "latest": true,
+      "latest": false,
       "rows": 12,
       "verified": true
     },
