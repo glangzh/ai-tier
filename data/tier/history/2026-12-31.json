@@ -1,0 +1,3338 @@
+{
+  "as_of": "2026-12-31",
+  "benchmark": "AAII v5.1.1",
+  "company_benchmarks": {
+    "default_id": "anthropic",
+    "references": [
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": "same",
+            "equivalent_date": "2026-12-21",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": "behind",
+            "equivalent_date": "2026-11-02",
+            "estimated": false,
+            "gap_days": 39,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": "behind",
+            "equivalent_date": "2026-10-19",
+            "estimated": false,
+            "gap_days": 30,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "out_of_range",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "out_of_range",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-12-21",
+        "date_start": "2026-09-22",
+        "id": "anthropic",
+        "line_key": "line.anthropic",
+        "name": "Anthropic",
+        "points": [
+          {
+            "date": "2026-09-22",
+            "model": "Claude Opus 5.5",
+            "score": 55
+          },
+          {
+            "date": "2026-11-09",
+            "model": "Claude Fable 5.2",
+            "score": 62
+          },
+          {
+            "date": "2026-12-21",
+            "model": "Claude Opus 5.6",
+            "score": 65
+          }
+        ],
+        "status": "ok"
+      },
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": "ahead",
+            "equivalent_date": "2026-12-11",
+            "estimated": false,
+            "gap_days": -39,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": "same",
+            "equivalent_date": "2026-12-11",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": "ahead",
+            "equivalent_date": "2026-12-04",
+            "estimated": false,
+            "gap_days": -16,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": "ahead",
+            "equivalent_date": "2026-10-24",
+            "estimated": false,
+            "gap_days": -12,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "ok",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": "behind",
+            "equivalent_date": "2026-10-21",
+            "estimated": false,
+            "gap_days": 61,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": "behind",
+            "equivalent_date": "2026-10-15",
+            "estimated": false,
+            "gap_days": 60,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": "behind",
+            "equivalent_date": "2026-10-11",
+            "estimated": false,
+            "gap_days": 52,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "out_of_range",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-12-11",
+        "date_start": "2026-09-22",
+        "id": "openai",
+        "line_key": "line.openai",
+        "name": "OpenAI",
+        "points": [
+          {
+            "date": "2026-09-22",
+            "model": "GPT-6 Luna (Max)",
+            "score": 24
+          },
+          {
+            "date": "2026-10-26",
+            "model": "GPT-6.1 Terra (Max)",
+            "score": 47
+          },
+          {
+            "date": "2026-11-17",
+            "model": "GPT-6.2 Sol (Max)",
+            "score": 54
+          },
+          {
+            "date": "2026-12-11",
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61
+          }
+        ],
+        "status": "ok"
+      },
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "out_of_range",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": "same",
+            "equivalent_date": "2026-09-21",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "out_of_range",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-09-21",
+        "date_start": "2026-09-21",
+        "id": "spacexai",
+        "line_key": "line.spacexai",
+        "name": "SpaceXAI",
+        "points": [
+          {
+            "date": "2026-09-21",
+            "model": "Grok 4.7 (High)",
+            "score": 34
+          }
+        ],
+        "status": "insufficient"
+      },
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": "ahead",
+            "equivalent_date": "2026-12-21",
+            "estimated": false,
+            "gap_days": -61,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": "ahead",
+            "equivalent_date": "2026-12-21",
+            "estimated": false,
+            "gap_days": -74,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "ok",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": "same",
+            "equivalent_date": "2026-12-21",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "out_of_range",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-12-21",
+        "date_start": "2026-10-23",
+        "id": "moonshot",
+        "line_key": "line.moonshot",
+        "name": "月之暗面",
+        "points": [
+          {
+            "date": "2026-10-23",
+            "model": "Kimi K3.1 Pro (Max)",
+            "score": 43
+          },
+          {
+            "date": "2026-12-21",
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44
+          }
+        ],
+        "status": "ok"
+      },
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": "ahead",
+            "equivalent_date": "2026-12-02",
+            "estimated": false,
+            "gap_days": -52,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": "ahead",
+            "equivalent_date": "2026-12-02",
+            "estimated": false,
+            "gap_days": -66,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "ok",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": "ahead",
+            "equivalent_date": "2026-12-02",
+            "estimated": false,
+            "gap_days": -8,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": "same",
+            "equivalent_date": "2026-12-02",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "out_of_range",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-12-02",
+        "date_start": "2026-08-26",
+        "id": "zhipu",
+        "line_key": "line.zhipu",
+        "name": "智谱",
+        "points": [
+          {
+            "date": "2026-08-26",
+            "model": "GLM-5.3-Flash (Max)",
+            "score": 26
+          },
+          {
+            "date": "2026-12-02",
+            "model": "GLM-5.4 (Max)",
+            "score": 37
+          }
+        ],
+        "status": "ok"
+      },
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": "ahead",
+            "equivalent_date": "2026-11-18",
+            "estimated": false,
+            "gap_days": -30,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": "behind",
+            "equivalent_date": "2026-11-18",
+            "estimated": false,
+            "gap_days": 16,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": "same",
+            "equivalent_date": "2026-11-18",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "out_of_range",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "out_of_range",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-11-18",
+        "date_start": "2026-10-28",
+        "id": "google",
+        "line_key": "line.google",
+        "name": "Google",
+        "points": [
+          {
+            "date": "2026-10-28",
+            "model": "Gemini 4 Carbon (High)",
+            "score": 55
+          },
+          {
+            "date": "2026-11-18",
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59
+          }
+        ],
+        "status": "ok"
+      },
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": "behind",
+            "equivalent_date": "2026-10-12",
+            "estimated": false,
+            "gap_days": 12,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": "same",
+            "equivalent_date": "2026-10-12",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "ok",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": "behind",
+            "equivalent_date": "2026-10-08",
+            "estimated": false,
+            "gap_days": 74,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": "behind",
+            "equivalent_date": "2026-10-02",
+            "estimated": false,
+            "gap_days": 73,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": "behind",
+            "equivalent_date": "2026-09-27",
+            "estimated": false,
+            "gap_days": 66,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "out_of_range",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-10-12",
+        "date_start": "2026-08-10",
+        "id": "meta",
+        "line_key": "line.meta",
+        "name": "Meta",
+        "points": [
+          {
+            "date": "2026-08-10",
+            "model": "Muse Glimmer (High)",
+            "score": 6
+          },
+          {
+            "date": "2026-10-12",
+            "model": "Muse Wonder Full (Max)",
+            "score": 46
+          }
+        ],
+        "status": "ok"
+      },
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "out_of_range",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": "same",
+            "equivalent_date": "2026-11-03",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "out_of_range",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-11-03",
+        "date_start": "2026-11-03",
+        "id": "tencent",
+        "line_key": "line.tencent",
+        "name": "腾讯",
+        "points": [
+          {
+            "date": "2026-11-03",
+            "model": "Tencent Hy4",
+            "score": 32
+          }
+        ],
+        "status": "insufficient"
+      },
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "out_of_range",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": "same",
+            "equivalent_date": "2026-11-16",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "out_of_range",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-11-16",
+        "date_start": "2026-11-16",
+        "id": "alibaba",
+        "line_key": "line.alibaba",
+        "name": "阿里巴巴",
+        "points": [
+          {
+            "date": "2026-11-16",
+            "model": "Qwen4 Max",
+            "score": 39
+          }
+        ],
+        "status": "insufficient"
+      },
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": "ahead",
+            "equivalent_date": "2026-12-14",
+            "estimated": false,
+            "gap_days": -60,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "ok",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": "ahead",
+            "equivalent_date": "2026-12-14",
+            "estimated": false,
+            "gap_days": -73,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "ok",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": "same",
+            "equivalent_date": "2026-12-14",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": "behind",
+            "equivalent_date": "2026-11-24",
+            "estimated": false,
+            "gap_days": 8,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "out_of_range",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-12-14",
+        "date_start": "2026-10-17",
+        "id": "deepseek",
+        "line_key": "line.deepseek",
+        "name": "DeepSeek",
+        "points": [
+          {
+            "date": "2026-10-17",
+            "model": "DeepSeek V4.1 Flash 1017 (Max)",
+            "score": 31
+          },
+          {
+            "date": "2026-12-14",
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40
+          }
+        ],
+        "status": "ok"
+      },
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "out_of_range",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": "same",
+            "equivalent_date": "2026-12-03",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "ok",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "out_of_range",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-12-03",
+        "date_start": "2026-12-03",
+        "id": "minimax",
+        "line_key": "line.minimax",
+        "name": "MiniMax",
+        "points": [
+          {
+            "date": "2026-12-03",
+            "model": "MiniMax-M4 (Max)",
+            "score": 43
+          }
+        ],
+        "status": "insufficient"
+      },
+      {
+        "benchmark": "AAII v5.1.1",
+        "comparisons": [
+          {
+            "company": "Anthropic",
+            "company_id": "anthropic",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Claude Opus 5.6 (Max, Default Fallback)",
+            "score": 65,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "OpenAI",
+            "company_id": "openai",
+            "date": "2026-12-11",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GPT-6.3 Astra (Max)",
+            "score": 61,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Google",
+            "company_id": "google",
+            "date": "2026-11-18",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Gemini 4 Neon (Xhigh)",
+            "score": 59,
+            "status": "out_of_range",
+            "tier": "T1"
+          },
+          {
+            "company": "Meta",
+            "company_id": "meta",
+            "date": "2026-10-12",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Muse Wonder Full (Max)",
+            "score": 46,
+            "status": "out_of_range",
+            "tier": "T3"
+          },
+          {
+            "company": "MiniMax",
+            "company_id": "minimax",
+            "date": "2026-12-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "MiniMax-M4 (Max)",
+            "score": 43,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "月之暗面",
+            "company_id": "moonshot",
+            "date": "2026-12-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Kimi K3.2 Flash (Max)",
+            "score": 44,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "阿里巴巴",
+            "company_id": "alibaba",
+            "date": "2026-11-16",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Qwen4 Max",
+            "score": 39,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "SpaceXAI",
+            "company_id": "spacexai",
+            "date": "2026-09-21",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Grok 4.7 (Xhigh)",
+            "score": 34,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "DeepSeek",
+            "company_id": "deepseek",
+            "date": "2026-12-14",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "DeepSeek V4.1 Flash 1214 (Max)",
+            "score": 40,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "智谱",
+            "company_id": "zhipu",
+            "date": "2026-12-02",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "GLM-5.4 (Max)",
+            "score": 37,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "腾讯",
+            "company_id": "tencent",
+            "date": "2026-11-03",
+            "direction": null,
+            "equivalent_date": null,
+            "estimated": false,
+            "gap_days": null,
+            "model": "Tencent Hy4",
+            "score": 32,
+            "status": "out_of_range",
+            "tier": "T4"
+          },
+          {
+            "company": "小米",
+            "company_id": "xiaomi",
+            "date": "2026-09-21",
+            "direction": "same",
+            "equivalent_date": "2026-09-21",
+            "estimated": false,
+            "gap_days": 0,
+            "model": "MiMo-V2.6-Pro",
+            "score": 27,
+            "status": "ok",
+            "tier": "T4"
+          }
+        ],
+        "date_end": "2026-09-21",
+        "date_start": "2026-09-21",
+        "id": "xiaomi",
+        "line_key": "line.xiaomi",
+        "name": "小米",
+        "points": [
+          {
+            "date": "2026-09-21",
+            "model": "MiMo-V2.6-Pro",
+            "score": 27
+          }
+        ],
+        "status": "insufficient"
+      }
+    ]
+  },
+  "frontier": {
+    "date": "2026-12-21",
+    "name": "Claude Opus 5.6",
+    "score": 65
+  },
+  "generated_at": "2026-12-31T08:08:29",
+  "model_tiers": {
+    "cuts": [
+      {
+        "days": 100,
+        "score": 54
+      },
+      {
+        "days": 200,
+        "score": 39
+      },
+      {
+        "days": 300,
+        "score": 24
+      }
+    ],
+    "models": [
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-12-21",
+        "kind": "anchor",
+        "model": "Claude Opus 5.6",
+        "score": 65,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Claude Opus 5.6 (Max, Default Fallback)",
+        "score": 65,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-11-09",
+        "kind": "anchor",
+        "model": "Claude Fable 5.2",
+        "score": 62,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-11-09",
+        "kind": "company",
+        "model": "Claude Fable 5.2 (Max, Default Fallback)",
+        "score": 62,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+        "score": 62,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Claude Opus 5.6 (High, Default Fallback)",
+        "score": 61,
+        "tier": "T1"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-12-11",
+        "kind": "company",
+        "model": "GPT-6.3 Astra (Max)",
+        "score": 61,
+        "tier": "T1"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-12-11",
+        "kind": "company",
+        "model": "GPT-6.3 Astra (Persistent)",
+        "score": 61,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-11-09",
+        "kind": "company",
+        "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+        "score": 59,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Claude Opus 5.6 (Low, Default Fallback)",
+        "score": 59,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Claude Opus 5.6 (Medium, Default Fallback)",
+        "score": 59,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Claude Sonnet 5.6 (Max, Default Fallback)",
+        "score": 59,
+        "tier": "T1"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-12-11",
+        "kind": "company",
+        "model": "GPT-6.3 Astra (Xhigh)",
+        "score": 59,
+        "tier": "T1"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-11-18",
+        "kind": "company",
+        "model": "Gemini 4 Neon (Xhigh)",
+        "score": 59,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-11-09",
+        "kind": "company",
+        "model": "Claude Fable 5.2 (High, Default Fallback)",
+        "score": 58,
+        "tier": "T1"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-12-11",
+        "kind": "company",
+        "model": "GPT-6.3 Astra (High)",
+        "score": 58,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+        "score": 57,
+        "tier": "T1"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-11-18",
+        "kind": "company",
+        "model": "Gemini 4 Neon (High)",
+        "score": 57,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-09-22",
+        "kind": "anchor",
+        "model": "Claude Opus 5.5",
+        "score": 55,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-09-22",
+        "kind": "company",
+        "model": "Claude Opus 5.5 (Max, Default Fallback)",
+        "score": 55,
+        "tier": "T1"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-10-28",
+        "kind": "company",
+        "model": "Gemini 4 Carbon (High)",
+        "score": 55,
+        "tier": "T1"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-12-18",
+        "kind": "company",
+        "model": "Gemini Helium (Xhigh)",
+        "score": 55,
+        "tier": "T1"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-11-09",
+        "kind": "company",
+        "model": "Claude Fable 5.2 (Medium, Default Fallback)",
+        "score": 54,
+        "tier": "T2"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Claude Sonnet 5.6 (High, Default Fallback)",
+        "score": 54,
+        "tier": "T2"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-11-17",
+        "kind": "company",
+        "model": "GPT-6.2 Sol (Max)",
+        "score": 54,
+        "tier": "T2"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-12-11",
+        "kind": "company",
+        "model": "GPT-6.3 Astra (Medium)",
+        "score": 54,
+        "tier": "T2"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-10-28",
+        "kind": "company",
+        "model": "Gemini 4 Carbon (Medium)",
+        "score": 53,
+        "tier": "T2"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-09-28",
+        "kind": "company",
+        "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
+        "score": 52,
+        "tier": "T2"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-11-17",
+        "kind": "company",
+        "model": "GPT-6.2 Sol (Xhigh)",
+        "score": 52,
+        "tier": "T2"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-11-09",
+        "kind": "company",
+        "model": "Claude Fable 5.2 (Low, Default Fallback)",
+        "score": 51,
+        "tier": "T2"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-11-17",
+        "kind": "company",
+        "model": "GPT-6.2 Sol (High)",
+        "score": 51,
+        "tier": "T2"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-11-12",
+        "kind": "company",
+        "model": "Gemini 4 Hydrogen (Xhigh)",
+        "score": 51,
+        "tier": "T2"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-11-18",
+        "kind": "company",
+        "model": "Gemini 4 Neon (Medium)",
+        "score": 51,
+        "tier": "T2"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-10-28",
+        "kind": "company",
+        "model": "Gemini 4 Carbon (Low)",
+        "score": 50,
+        "tier": "T2"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-12-18",
+        "kind": "company",
+        "model": "Gemini Helium (High)",
+        "score": 50,
+        "tier": "T2"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+        "score": 49,
+        "tier": "T2"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-11-17",
+        "kind": "company",
+        "model": "GPT-6.2 Sol (Medium)",
+        "score": 48,
+        "tier": "T2"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-10-26",
+        "kind": "company",
+        "model": "GPT-6.1 Terra (Max)",
+        "score": 47,
+        "tier": "T2"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-11-12",
+        "kind": "company",
+        "model": "Gemini 4 Hydrogen (High)",
+        "score": 47,
+        "tier": "T2"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Claude Sonnet 5.6 (Low, Default Fallback)",
+        "score": 46,
+        "tier": "T2"
+      },
+      {
+        "company": "Meta",
+        "company_id": "meta",
+        "date": "2026-10-12",
+        "kind": "company",
+        "model": "Muse Wonder Full (Max)",
+        "score": 46,
+        "tier": "T2"
+      },
+      {
+        "company": "月之暗面",
+        "company_id": "moonshot",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Kimi K3.2 Flash (Max)",
+        "score": 44,
+        "tier": "T2"
+      },
+      {
+        "company": "月之暗面",
+        "company_id": "moonshot",
+        "date": "2026-10-23",
+        "kind": "company",
+        "model": "Kimi K3.1 Pro (Max)",
+        "score": 43,
+        "tier": "T2"
+      },
+      {
+        "company": "MiniMax",
+        "company_id": "minimax",
+        "date": "2026-12-03",
+        "kind": "company",
+        "model": "MiniMax-M4 (Max)",
+        "score": 43,
+        "tier": "T2"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-10-26",
+        "kind": "company",
+        "model": "GPT-6.1 Terra (Xhigh)",
+        "score": 41,
+        "tier": "T2"
+      },
+      {
+        "company": "月之暗面",
+        "company_id": "moonshot",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Kimi K3.2 Flash (Xhigh)",
+        "score": 41,
+        "tier": "T2"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-12-18",
+        "kind": "company",
+        "model": "Gemini Helium (Medium)",
+        "score": 40,
+        "tier": "T2"
+      },
+      {
+        "company": "Meta",
+        "company_id": "meta",
+        "date": "2026-10-12",
+        "kind": "company",
+        "model": "Muse Wonder (Max)",
+        "score": 40,
+        "tier": "T2"
+      },
+      {
+        "company": "DeepSeek",
+        "company_id": "deepseek",
+        "date": "2026-12-14",
+        "kind": "company",
+        "model": "DeepSeek V4.1 Flash 1214 (Max)",
+        "score": 40,
+        "tier": "T2"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-12-11",
+        "kind": "company",
+        "model": "GPT-6.3 Astra (Low)",
+        "score": 39,
+        "tier": "T3"
+      },
+      {
+        "company": "月之暗面",
+        "company_id": "moonshot",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Kimi K3.2 Flash (High)",
+        "score": 39,
+        "tier": "T3"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-11-18",
+        "kind": "company",
+        "model": "Gemini 4 Neon (Low)",
+        "score": 39,
+        "tier": "T3"
+      },
+      {
+        "company": "阿里巴巴",
+        "company_id": "alibaba",
+        "date": "2026-11-16",
+        "kind": "company",
+        "model": "Qwen4 Max",
+        "score": 39,
+        "tier": "T3"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-10-26",
+        "kind": "company",
+        "model": "GPT-6.1 Terra (High)",
+        "score": 38,
+        "tier": "T3"
+      },
+      {
+        "company": "MiniMax",
+        "company_id": "minimax",
+        "date": "2026-12-03",
+        "kind": "company",
+        "model": "MiniMax-M4 (Low)",
+        "score": 38,
+        "tier": "T3"
+      },
+      {
+        "company": "智谱",
+        "company_id": "zhipu",
+        "date": "2026-12-02",
+        "kind": "company",
+        "model": "GLM-5.4 (Max)",
+        "score": 37,
+        "tier": "T3"
+      },
+      {
+        "company": "Meta",
+        "company_id": "meta",
+        "date": "2026-10-12",
+        "kind": "company",
+        "model": "Muse Wonder (High)",
+        "score": 37,
+        "tier": "T3"
+      },
+      {
+        "company": "Meta",
+        "company_id": "meta",
+        "date": "2026-12-08",
+        "kind": "company",
+        "model": "Muse Ember 1.1 (Max)",
+        "score": 37,
+        "tier": "T3"
+      },
+      {
+        "company": "DeepSeek",
+        "company_id": "deepseek",
+        "date": "2026-12-14",
+        "kind": "company",
+        "model": "DeepSeek V4.1 Flash 1214 (High)",
+        "score": 37,
+        "tier": "T3"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-11-17",
+        "kind": "company",
+        "model": "GPT-6.2 Sol (Low)",
+        "score": 36,
+        "tier": "T3"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-11-12",
+        "kind": "company",
+        "model": "Gemini 4 Hydrogen (Medium)",
+        "score": 36,
+        "tier": "T3"
+      },
+      {
+        "company": "Meta",
+        "company_id": "meta",
+        "date": "2026-12-08",
+        "kind": "company",
+        "model": "Muse Ember 1.1 (Xhigh)",
+        "score": 36,
+        "tier": "T3"
+      },
+      {
+        "company": "DeepSeek",
+        "company_id": "deepseek",
+        "date": "2026-12-14",
+        "kind": "company",
+        "model": "DeepSeek V4.1 Flash 1214 (Low)",
+        "score": 35,
+        "tier": "T3"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-10-07",
+        "kind": "company",
+        "model": "Claude Haiku 5.5 (Max)",
+        "score": 34,
+        "tier": "T3"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-10-26",
+        "kind": "company",
+        "model": "GPT-6.1 Terra (Medium)",
+        "score": 34,
+        "tier": "T3"
+      },
+      {
+        "company": "SpaceXAI",
+        "company_id": "spacexai",
+        "date": "2026-09-21",
+        "kind": "company",
+        "model": "Grok 4.7 (High)",
+        "score": 34,
+        "tier": "T3"
+      },
+      {
+        "company": "SpaceXAI",
+        "company_id": "spacexai",
+        "date": "2026-09-21",
+        "kind": "company",
+        "model": "Grok 4.7 (Xhigh)",
+        "score": 34,
+        "tier": "T3"
+      },
+      {
+        "company": "Meta",
+        "company_id": "meta",
+        "date": "2026-12-08",
+        "kind": "company",
+        "model": "Muse Ember 1.1 (High)",
+        "score": 34,
+        "tier": "T3"
+      },
+      {
+        "company": "月之暗面",
+        "company_id": "moonshot",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Kimi K3.2 Flash (Medium)",
+        "score": 33,
+        "tier": "T3"
+      },
+      {
+        "company": "腾讯",
+        "company_id": "tencent",
+        "date": "2026-11-03",
+        "kind": "company",
+        "model": "Tencent Hy4",
+        "score": 32,
+        "tier": "T3"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-10-07",
+        "kind": "company",
+        "model": "Claude Haiku 5.5 (Xhigh)",
+        "score": 31,
+        "tier": "T3"
+      },
+      {
+        "company": "Meta",
+        "company_id": "meta",
+        "date": "2026-12-18",
+        "kind": "company",
+        "model": "Muse Glimmer 1.5 (Xhigh)",
+        "score": 31,
+        "tier": "T3"
+      },
+      {
+        "company": "DeepSeek",
+        "company_id": "deepseek",
+        "date": "2026-10-17",
+        "kind": "company",
+        "model": "DeepSeek V4.1 Flash 1017 (Max)",
+        "score": 31,
+        "tier": "T3"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-10-26",
+        "kind": "company",
+        "model": "GPT-6.1 Terra (Non-reasoning)",
+        "score": 28,
+        "tier": "T3"
+      },
+      {
+        "company": "SpaceXAI",
+        "company_id": "spacexai",
+        "date": "2026-09-21",
+        "kind": "company",
+        "model": "Grok 4.7 (Low)",
+        "score": 28,
+        "tier": "T3"
+      },
+      {
+        "company": "月之暗面",
+        "company_id": "moonshot",
+        "date": "2026-12-21",
+        "kind": "company",
+        "model": "Kimi K3.2 Flash (Low)",
+        "score": 28,
+        "tier": "T3"
+      },
+      {
+        "company": "智谱",
+        "company_id": "zhipu",
+        "date": "2026-12-02",
+        "kind": "company",
+        "model": "GLM-5.4 (Low)",
+        "score": 27,
+        "tier": "T3"
+      },
+      {
+        "company": "小米",
+        "company_id": "xiaomi",
+        "date": "2026-09-21",
+        "kind": "company",
+        "model": "MiMo-V2.6-Pro",
+        "score": 27,
+        "tier": "T3"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-10-07",
+        "kind": "company",
+        "model": "Claude Haiku 5.5 (High)",
+        "score": 26,
+        "tier": "T3"
+      },
+      {
+        "company": "智谱",
+        "company_id": "zhipu",
+        "date": "2026-08-26",
+        "kind": "company",
+        "model": "GLM-5.3-Flash (Max)",
+        "score": 26,
+        "tier": "T3"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-10-26",
+        "kind": "company",
+        "model": "GPT-6.1 Terra (Low)",
+        "score": 25,
+        "tier": "T3"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-12-18",
+        "kind": "company",
+        "model": "Gemini Helium (Low)",
+        "score": 25,
+        "tier": "T3"
+      },
+      {
+        "company": "DeepSeek",
+        "company_id": "deepseek",
+        "date": "2026-12-14",
+        "kind": "company",
+        "model": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+        "score": 25,
+        "tier": "T3"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-09-22",
+        "kind": "company",
+        "model": "GPT-6 Luna (Max)",
+        "score": 24,
+        "tier": "T4"
+      },
+      {
+        "company": "阿里巴巴",
+        "company_id": "alibaba",
+        "date": "2026-12-04",
+        "kind": "company",
+        "model": "Qwen4 35B A3B (Xhigh)",
+        "score": 24,
+        "tier": "T4"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-10-07",
+        "kind": "company",
+        "model": "Claude Haiku 5.5 (Medium)",
+        "score": 22,
+        "tier": "T4"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-11-12",
+        "kind": "company",
+        "model": "Gemini 4 Hydrogen (Low)",
+        "score": 22,
+        "tier": "T4"
+      },
+      {
+        "company": "腾讯",
+        "company_id": "tencent",
+        "date": "2026-11-16",
+        "kind": "company",
+        "model": "Tencent Hy4 Flash",
+        "score": 22,
+        "tier": "T4"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-09-22",
+        "kind": "company",
+        "model": "GPT-6 Luna (Xhigh)",
+        "score": 21,
+        "tier": "T4"
+      },
+      {
+        "company": "Google",
+        "company_id": "google",
+        "date": "2026-12-18",
+        "kind": "company",
+        "model": "Gemini Helium (Minimal)",
+        "score": 21,
+        "tier": "T4"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-09-22",
+        "kind": "company",
+        "model": "GPT-6 Luna (High)",
+        "score": 19,
+        "tier": "T4"
+      },
+      {
+        "company": "Anthropic",
+        "company_id": "anthropic",
+        "date": "2026-10-07",
+        "kind": "company",
+        "model": "Claude Haiku 5.5 (Low)",
+        "score": 17,
+        "tier": "T4"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-09-22",
+        "kind": "company",
+        "model": "GPT-6 Luna (Medium)",
+        "score": 16,
+        "tier": "T4"
+      },
+      {
+        "company": "阿里巴巴",
+        "company_id": "alibaba",
+        "date": "2026-12-04",
+        "kind": "company",
+        "model": "Qwen4 35B A3B (Non-reasoning)",
+        "score": 14,
+        "tier": "T4"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-09-22",
+        "kind": "company",
+        "model": "GPT-6 Luna (Low)",
+        "score": 9,
+        "tier": "T4"
+      },
+      {
+        "company": "OpenAI",
+        "company_id": "openai",
+        "date": "2026-09-22",
+        "kind": "company",
+        "model": "GPT-6 Luna (Non-reasoning)",
+        "score": 9,
+        "tier": "T4"
+      },
+      {
+        "company": "Meta",
+        "company_id": "meta",
+        "date": "2026-08-10",
+        "kind": "company",
+        "model": "Muse Glimmer (High)",
+        "score": 6,
+        "tier": "T4"
+      }
+    ],
+    "rule": "score_strictly_greater"
+  },
+  "pools": {
+    "main": {
+      "Claude Fable 5.2": [
+        62,
+        "2026-11-09"
+      ],
+      "Claude Opus 5.5": [
+        55,
+        "2026-09-22"
+      ],
+      "Claude Opus 5.6": [
+        65,
+        "2026-12-21"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "anchor": "—（基准自身）",
+      "company_id": "anthropic",
+      "d": 0,
+      "date": "2026-12-21",
+      "dt": 0,
+      "estimated": false,
+      "g": 0,
+      "model": "Claude Opus 5.6 (Max, Default Fallback)",
+      "name": "Anthropic",
+      "overridden": false,
+      "score": 65,
+      "tier": "T1",
+      "up": false
+    },
+    {
+      "anchor": "Claude Opus 5.5 → Claude Fable 5.2",
+      "company_id": "openai",
+      "d": 88,
+      "date": "2026-12-11",
+      "dt": 39,
+      "estimated": false,
+      "g": 49,
+      "model": "GPT-6.3 Astra (Max)",
+      "name": "OpenAI",
+      "overridden": false,
+      "score": 61,
+      "tier": "T1",
+      "up": false
+    },
+    {
+      "anchor": "Claude Opus 5.5 → Claude Fable 5.2",
+      "company_id": "google",
+      "d": 92,
+      "date": "2026-11-18",
+      "dt": 30,
+      "estimated": false,
+      "g": 63,
+      "model": "Gemini 4 Neon (Xhigh)",
+      "name": "Google",
+      "overridden": false,
+      "score": 59,
+      "tier": "T1",
+      "up": false
+    },
+    {
+      "anchor": "Claude Opus 5.5 → Claude Fable 5.2 (外推)",
+      "company_id": "meta",
+      "d": 233,
+      "date": "2026-10-12",
+      "dt": 82,
+      "estimated": false,
+      "g": 152,
+      "model": "Muse Wonder Full (Max)",
+      "name": "Meta",
+      "overridden": false,
+      "score": 46,
+      "tier": "T3",
+      "up": false
+    },
+    {
+      "anchor": "Claude Opus 5.5 → Claude Fable 5.2 (外推)",
+      "company_id": "minimax",
+      "d": 327,
+      "date": "2026-12-03",
+      "dt": 154,
+      "estimated": false,
+      "g": 172,
+      "model": "MiniMax-M4 (Max)",
+      "name": "MiniMax",
+      "overridden": false,
+      "score": 43,
+      "tier": "T4",
+      "up": false
+    },
+    {
+      "anchor": "Claude Opus 5.5 → Claude Fable 5.2 (外推)",
+      "company_id": "moonshot",
+      "d": 331,
+      "date": "2026-12-21",
+      "dt": 165,
+      "estimated": false,
+      "g": 165,
+      "model": "Kimi K3.2 Flash (Max)",
+      "name": "月之暗面",
+      "overridden": false,
+      "score": 44,
+      "tier": "T4",
+      "up": false
+    },
+    {
+      "anchor": "Claude Opus 5.5 → Claude Fable 5.2 (外推)",
+      "company_id": "alibaba",
+      "d": 364,
+      "date": "2026-11-16",
+      "dt": 165,
+      "estimated": false,
+      "g": 200,
+      "model": "Qwen4 Max",
+      "name": "阿里巴巴",
+      "overridden": false,
+      "score": 39,
+      "tier": "T4",
+      "up": false
+    },
+    {
+      "anchor": "Claude Opus 5.5 → Claude Fable 5.2 (外推)",
+      "company_id": "spacexai",
+      "d": 377,
+      "date": "2026-09-21",
+      "dt": 143,
+      "estimated": false,
+      "g": 234,
+      "model": "Grok 4.7 (Xhigh)",
+      "name": "SpaceXAI",
+      "overridden": false,
+      "score": 34,
+      "tier": "T4",
+      "up": false
+    },
+    {
+      "anchor": "Claude Opus 5.5 → Claude Fable 5.2 (外推)",
+      "company_id": "deepseek",
+      "d": 379,
+      "date": "2026-12-14",
+      "dt": 186,
+      "estimated": false,
+      "g": 193,
+      "model": "DeepSeek V4.1 Flash 1214 (Max)",
+      "name": "DeepSeek",
+      "overridden": false,
+      "score": 40,
+      "tier": "T4",
+      "up": false
+    },
+    {
+      "anchor": "Claude Opus 5.5 → Claude Fable 5.2 (外推)",
+      "company_id": "zhipu",
+      "d": 408,
+      "date": "2026-12-02",
+      "dt": 194,
+      "estimated": false,
+      "g": 213,
+      "model": "GLM-5.4 (Max)",
+      "name": "智谱",
+      "overridden": false,
+      "score": 37,
+      "tier": "T4",
+      "up": false
+    },
+    {
+      "anchor": "Claude Opus 5.5 → Claude Fable 5.2 (外推)",
+      "company_id": "tencent",
+      "d": 447,
+      "date": "2026-11-03",
+      "dt": 200,
+      "estimated": false,
+      "g": 248,
+      "model": "Tencent Hy4",
+      "name": "腾讯",
+      "overridden": false,
+      "score": 32,
+      "tier": "T4",
+      "up": false
+    },
+    {
+      "anchor": "Claude Opus 5.5 → Claude Fable 5.2 (外推)",
+      "company_id": "xiaomi",
+      "d": 473,
+      "date": "2026-09-21",
+      "dt": 191,
+      "estimated": false,
+      "g": 282,
+      "model": "MiMo-V2.6-Pro",
+      "name": "小米",
+      "overridden": false,
+      "score": 27,
+      "tier": "T4",
+      "up": false
+    }
+  ],
+  "schema_version": 5,
+  "self_check": [
+    {
+      "detail": "全部模型统一通过（连续精度自洽，取整偏差 ≤1 天）",
+      "item": "D 口径（D=G+Δt）",
+      "ok": true
+    },
+    {
+      "detail": "12 家可选，7 家可计算，5 家待补曲线",
+      "item": "公司对标曲线",
+      "ok": true
+    },
+    {
+      "detail": "66 对，可算 11，换参照一致，前沿池 2 段逐段扰动（每段拉长一半）分档成员全部不变；最陡段 Claude Opus 5.5→Claude Fable 5.2（0.15 分/天）",
+      "item": "两两验证（ALG-08）",
+      "ok": true
+    },
+    {
+      "detail": "全部带状态；其中池外外推 9 家（标注方向、距离与斜率）",
+      "item": "边界状态（ALG-03）",
+      "ok": true
+    },
+    {
+      "detail": "锚点分数/日期均严格递增，斜率均为正且 ≤1 分/天；前沿附近每降 1 分 D 增加 28.0 天",
+      "item": "锚点与敏感度（ALG-05）",
+      "ok": true
+    },
+    {
+      "detail": "12 条曲线均绑定 AAII v5.1.1 并带内容指纹；pools.wide 显式标注为历史快照、不参与主口径",
+      "item": "曲线版本隔离（ALG-06）",
+      "ok": true
+    },
+    {
+      "detail": "政策版本 pv-448f1d0862；在途修正 0 家、覆盖档位 0 家，触发与失效条件齐备",
+      "item": "政策版本（ALG-07）",
+      "ok": true
+    },
+    {
+      "detail": "0 家估算：区间端点有序、端点覆盖点值、梯队保持单值；无跨档",
+      "item": "估算区间（ALG-02）",
+      "ok": true
+    },
+    {
+      "detail": "12 行：计算档位可由 D 复算，政策来源显式，当前无政策调整",
+      "item": "层级分离（ALG-04）",
+      "ok": true
+    },
+    {
+      "detail": "12 行全部通过",
+      "item": "分档区间（左闭右开）",
+      "ok": true
+    },
+    {
+      "detail": "曲线内提前发布负值归入 T1；异常仍拒绝",
+      "item": "有符号时差有效性",
+      "ok": true
+    },
+    {
+      "detail": "Muse Spark 1.1 230  →  Muse Spark 1.2 182  →  Muse Spark 1.3 117　（固定发布日 2026-09-02）",
+      "item": "单调性（分升则 D 降）",
+      "ok": true
+    },
+    {
+      "detail": "Claude Opus 5.6",
+      "item": "前沿锚自洽（D=0）",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "item": "在途修正适用性",
+      "ok": true
+    }
+  ],
+  "tier_bands": [
+    {
+      "hi": 100,
+      "label": "T1",
+      "lo": 0
+    },
+    {
+      "hi": 200,
+      "label": "T2",
+      "lo": 100
+    },
+    {
+      "hi": 300,
+      "label": "T3",
+      "lo": 200
+    },
+    {
+      "hi": null,
+      "label": "T4",
+      "lo": 300
+    }
+  ]
+}

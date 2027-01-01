@@ -51,7 +51,7 @@
     }
   ],
   "meta": {
-    "as_of": "2026-12-30",
+    "as_of": "2027-01-01",
     "benchmark": "AAII v5.1.1",
     "frontier": {
       "date": "2026-12-21",
@@ -176,56 +176,56 @@
       "company_id": "spacexai",
       "dims": {
         "agent": {
-          "anchor_gens": 2,
-          "beyond_pool": true,
-          "gap_days": 2237,
-          "score": 60,
-          "status": "estimated"
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "analysis": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": 52.5,
-          "status": "no_timeline"
+          "score": null,
+          "status": "unmeasured"
         },
         "coding": {
-          "anchor_gens": 2,
-          "beyond_pool": true,
-          "gap_days": 2657,
-          "score": 41.6,
-          "status": "measured"
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         },
         "general": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": 43.5,
-          "status": "no_timeline"
+          "score": null,
+          "status": "unmeasured"
         },
         "hallucination": {
           "anchor_gens": 2,
           "beyond_pool": false,
-          "gap_days": -18,
-          "score": 80,
+          "gap_days": -40,
+          "score": 93.9,
           "status": "measured"
         },
         "knowledge": {
           "anchor_gens": null,
           "beyond_pool": false,
           "gap_days": null,
-          "score": 45.7,
+          "score": 54.8,
           "status": "no_timeline"
         },
         "science": {
-          "anchor_gens": 2,
-          "beyond_pool": true,
-          "gap_days": 182,
-          "score": 30.4,
-          "status": "measured"
+          "anchor_gens": null,
+          "beyond_pool": false,
+          "gap_days": null,
+          "score": null,
+          "status": "unmeasured"
         }
       },
-      "model": "Grok 4.7 (Xhigh)",
+      "model": "Grok 5 (High)",
       "name": "SpaceXAI"
     },
     {

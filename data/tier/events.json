@@ -240,7 +240,7 @@
     "spacexai": {
       "availability_change": 0,
       "benchmark_upgrade": 3,
-      "model_release": 3,
+      "model_release": 5,
       "score_revision": 1
     },
     "tencent": {
@@ -585,26 +585,6 @@
       "date": "2026-09-21",
       "id": "spacexai:Grok 4.7 (High):release",
       "model": "Grok 4.7 (High)",
-      "score": 34,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v5.1.1",
-      "company_id": "spacexai",
-      "date": "2026-09-21",
-      "id": "spacexai:Grok 4.7 (Low):release",
-      "model": "Grok 4.7 (Low)",
-      "score": 28,
-      "stage": "official",
-      "type": "model_release"
-    },
-    {
-      "benchmark": "AAII v5.1.1",
-      "company_id": "spacexai",
-      "date": "2026-09-21",
-      "id": "spacexai:Grok 4.7 (Xhigh):release",
-      "model": "Grok 4.7 (Xhigh)",
       "score": 34,
       "stage": "official",
       "type": "model_release"
@@ -1746,10 +1726,50 @@
       "model": "MiMo-V2.6-Pro",
       "score": 27,
       "type": "benchmark_upgrade"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "spacexai",
+      "date": "2026-12-31",
+      "id": "spacexai:Grok 5 (High):release",
+      "model": "Grok 5 (High)",
+      "score": 60,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "spacexai",
+      "date": "2026-12-31",
+      "id": "spacexai:Grok 5 (Low):release",
+      "model": "Grok 5 (Low)",
+      "score": 48,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "spacexai",
+      "date": "2026-12-31",
+      "id": "spacexai:Grok 5 (Max):release",
+      "model": "Grok 5 (Max)",
+      "score": 60,
+      "stage": "official",
+      "type": "model_release"
+    },
+    {
+      "benchmark": "AAII v5.1.1",
+      "company_id": "spacexai",
+      "date": "2026-12-31",
+      "id": "spacexai:Grok 5 (Medium):release",
+      "model": "Grok 5 (Medium)",
+      "score": 57,
+      "stage": "official",
+      "type": "model_release"
     }
   ],
   "meta": {
-    "as_of": "2026-12-30",
+    "as_of": "2027-01-01",
     "benchmark": "AAII v5.1.1",
     "note": "事件流；benchmark_upgrade = 同一模型换了评测版本（口径变更，不是能力变化）"
   }
